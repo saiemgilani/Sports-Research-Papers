@@ -1,6 +1,6 @@
 # Sports Analytics Opportunities
 
-Generated: 2026-12-01T11:43:18.875168Z
+Generated: 2026-12-02T11:44:27.492453Z
 
 Deadlines are normalized to the timezone shown. Always confirm details on the official page before submitting.
 
@@ -44,5 +44,5 @@ Deadlines are normalized to the timezone shown. Always confirm details on the of
 | mit-ssac-research-paper-competition | ok | false | - |
 | mlsa | ok | false | - |
 | nessis | ok | false | - |
-| nfl-big-data-bowl | ok | true | - |
+| nfl-big-data-bowl | ok | false | - |
 | wsaj | ok | false | - |
