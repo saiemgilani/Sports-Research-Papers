@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T11:44:27.492453Z",
+  "generated_at": "2026-12-03T11:44:27.062530Z",
   "sources": [
     {
       "source_id": "mit-ssac-research-paper-competition",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.sloansportsconference.com/research-paper-competition",
       "final_url": "https://www.sloansportsconference.com/research-paper-competition",
       "http_status": 200,
-      "content_sha256": "4e93516f26c1afe13ca93f83531ee16eb404f769fc8187117f3961a714a59b8b",
-      "changed": false,
+      "content_sha256": "e38bba059eda1d24ccb145d492b174725a722c63193b6a4fb0b49f2e3422d092",
+      "changed": true,
       "missing_markers": [],
       "date_mentions": [
         "on finals. Timeline (all times Eastern Time) Abstract submission due: Oct. 1, 2026 11:59 p.m. Full paper requests sent out: Late-October 2026 Full paper",
@@ -21,12 +21,12 @@
     {
       "source_id": "mit-ssac-competitions",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.sloansportsconference.com/competitions",
       "final_url": "https://www.sloansportsconference.com/competitions",
       "http_status": 200,
-      "content_sha256": "6f1d022921fed999a916cd677f990e03def591f896252cee204ef46e79e2d1fe",
-      "changed": false,
+      "content_sha256": "130cc5a611d290d4c9093cfac7c3d1dcb201c2a632453eec1cfeec41e787fe19",
+      "changed": true,
       "missing_markers": [],
       "date_mentions": [],
       "error": ""
@@ -34,7 +34,7 @@
     {
       "source_id": "nessis",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.nessis.org/call.html",
       "final_url": "https://www.nessis.org/call.html",
       "http_status": 200,
@@ -50,7 +50,7 @@
     {
       "source_id": "cassis",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.cascadiasports.com/",
       "final_url": "https://www.cascadiasports.com/",
       "http_status": 200,
@@ -65,7 +65,7 @@
     {
       "source_id": "cmsac",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.cmsaconference.com/",
       "final_url": "https://www.cmsaconference.com/",
       "http_status": 200,
@@ -78,7 +78,7 @@
     {
       "source_id": "csas",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://statds.org/events/csas2026/",
       "final_url": "https://statds.org/events/csas2026/",
       "http_status": 200,
@@ -91,7 +91,7 @@
     {
       "source_id": "mlsa",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://dtai.cs.kuleuven.be/events/MLSA26/",
       "final_url": "https://dtai.cs.kuleuven.be/events/MLSA26/",
       "http_status": 200,
@@ -108,7 +108,7 @@
     {
       "source_id": "mathsport-international",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.mathsportinternational.com/",
       "final_url": "https://www.mathsportinternational.com/",
       "http_status": 200,
@@ -121,7 +121,7 @@
     {
       "source_id": "mathsport-asia",
       "status": "markers_missing",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://iimk.ac.in/apps/mathsport26/",
       "final_url": "https://iimk.ac.in/apps/mathsport26/",
       "http_status": 200,
@@ -144,12 +144,12 @@
     {
       "source_id": "hudl-performance-insights",
       "status": "markers_missing",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.hudl.com/blog/hpi-2026-research-competition",
       "final_url": "https://www.hudl.com/blog/hpi-2026-research-competition",
       "http_status": 200,
       "content_sha256": "db66375c6e1f7e82f602617d44746c74f4a4022c3bb00512126ee2b3a434d541",
-      "changed": true,
+      "changed": false,
       "missing_markers": [
         "Friday 3rd July 2026"
       ],
@@ -168,7 +168,7 @@
     {
       "source_id": "nfl-big-data-bowl",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://operations.nfl.com/programs-initiatives/innovation/big-data-bowl",
       "final_url": "https://operations.nfl.com/platforms-initiatives/innovation/big-data-bowl",
       "http_status": 200,
@@ -183,7 +183,7 @@
     {
       "source_id": "kaggle-sports",
       "status": "auth_required",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://www.kaggle.com/api/v1/competitions/list?search=sports",
       "final_url": "",
       "http_status": null,
@@ -196,12 +196,12 @@
     {
       "source_id": "wsaj",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://wsb.wharton.upenn.edu/wharton-sports-analytics-journal/submission-guidelines/",
       "final_url": "https://wsb.wharton.upenn.edu/wharton-sports-analytics-journal/submission-guidelines/",
       "http_status": 200,
-      "content_sha256": "c42a89953864d20eb557cd813badce0bc0cc40088d70f88e113b2a139f883ff4",
-      "changed": false,
+      "content_sha256": "ff0cc4992e4b0889b1310721fe623f869a229c6a1bd1e0af8a174f5a1654f9ab",
+      "changed": true,
       "missing_markers": [],
       "date_mentions": [],
       "error": ""
@@ -209,7 +209,7 @@
     {
       "source_id": "jsdss",
       "status": "ok",
-      "checked_at": "2026-12-02T11:44:27.492453Z",
+      "checked_at": "2026-12-03T11:44:27.062530Z",
       "url": "https://journals.charlotte.edu/index.php/jsdss/about/submissions",
       "final_url": "https://journals.charlotte.edu/index.php/jsdss/about/submissions",
       "http_status": 200,
