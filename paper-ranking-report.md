@@ -715,3 +715,11 @@ No new papers. arXiv skipped the Thanksgiving mailing (the listings still show 2
 ## arXiv roundup 2026-12-05
 
 No new papers: arXiv does not announce on Saturdays, and a re-check of the 80 most recent sports-keyword submissions found nothing relevant that is not already in the library. See `roundups/2026-12-05.md`.
+
+## arXiv roundup 2026-12-07
+
+| Paper | Sport | N | P | R | Score | Takeaway |
+|---|---|--:|--:|--:|--:|---|
+| [Learning to Compile Video Corpora for Agentic Analysis](https://arxiv.org/abs/2612.06693) | Basketball / soccer / hockey video corpora, LLM analysis agents | 7 | 5 | 7 | 19/30 | A coding agent learns how to organise a 5,670-hour sports video corpus (event tables, tools, strategies), keeping only changes that raise accuracy or cut cost. On the new VCI benchmark (2,100 multi-game questions, 7,430 games) accuracy rises 31.5 points over the raw corpus and 30 over the best hand-built index, with 29-52% fewer tokens; a basketball-compiled corpus lifts soccer by 36 points. Code and data on GitHub. Announced 2026-12-07. |
+| [SpoTTA: Precise Event Spotting Through Practical Test-Time Adaptation](https://arxiv.org/abs/2612.07256) | Soccer / broadcast video event spotting | 6 | 4 | 4 | 14/30 | Test-time adaptation for header spotting across 15 men's and women's World Cups (1990-2018): a memory bank of rare event clips, a batch-norm tether to source statistics and a drift-adaptive teacher lift tight mAP from 48.0 to 52.0, where plain RoTTA falls below the unadapted model. Single event type; code promised, dataset release unclear. Announced 2026-12-07. |
+| [The Soccer Similarity Score](https://arxiv.org/abs/2612.06465) | Soccer / EPL team-season similarity | 3 | 4 | 7 | 14/30 | Mahalanobis (whitened) distance on 40 basic FBref stats ranks the most similar EPL team-seasons, 2000-2025, with a Shiny explorer; no outcome validation. Useful as a record that Stats Perform ended FBref's Opta feed in early 2026, which removed xG and other advanced stats. Announced 2026-12-07. |
