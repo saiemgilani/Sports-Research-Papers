@@ -1,0 +1,653 @@
+season,earliest_season,book,change,path,prev_path,rule_no,section_no,article_no,heading,section_heading,rule_heading,source_url
+2026,2024,2026,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,1.4.10,1.4.10,1,4,10,Prohibited Signal Devices,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,12.1.1,12.1.1,12,1,1,Purpose,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,12.1.3,12.7.1,12,1,3,Criterion for Overturn,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,added,12.3.5,,12,3,5,Targeting,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,12.3.6,12.3.6,12,3,6,Miscellaneous,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,12.5.2,12.5.2,12,5,2,When To Stop a Game,Initiating the Replay Process,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,removed,12.7,12.7,12,7,,Overturning an On-Field Ruling,Overturning an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,2.11.1,2.11.1,2,11,1,Fumble,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,2.16.10,2.16.10,2,16,10,Scrimmage Kick Formation,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,added,2.16.11,,2,16,11,Fair Catch Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,2.8.3,2.8.3,2,8,3,Invalid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,moved,3.3.10,3.3.9,3,3,10,Helmet Comes Off - Timeout,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,added,3.3.5,,3,3,5,Two-Minute Timeout,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,moved,3.3.6,3.3.5,3,3,6,Injury Timeout,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,moved,3.3.7,3.3.6,3,3,7,Violation Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,moved,3.3.8,3.3.7,3,3,8,Length of Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,moved,3.3.9,3.3.8,3,3,9,Referee's Notification,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,3.4.4,3.4.4,3,4,4,10-Second Runoff from Game Clock-Foul,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,6.3.14,6.3.14,6,3,14,Defensive Linemen on Scrimmage Kick Plays,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,retitled,7.3.12,7.3.12,7,3,12,Team B Personal Foul and Unsportsmanlike Conduct During Legal Forward Pass Play,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,9.1.14,9.1.14,9,1,14,Contact Against the Snapper,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,9.1.15,9.1.15,9,1,15,Horse-Collar Tackle,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,retitled,9.1.3,9.1.3,9,1,3,Targeting and Making Forcible Contact With the Crown of the Helmet,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2026,2024,2026,changed,9.2.1,9.2.1,9,2,1,Unsportsmanlike Acts,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,added,11.1.3,,11,1,3,,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,11.2.2,11.2.2,11,2,2,,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,12.4.3,12.4.3,12,4,3,Location,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,2.2.4,2.2.4,2,2,4,When Ball Is Ready for Play,"The Ball: Live, Dead, Loose, Ready For Play",Definitions,https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,3.2.3,3.2.3,3,2,3,Extension of Periods,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,3.3.4,3.3.4,3,3,4,Charged Team Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,3.4.4,3.4.4,3,4,4,,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2023,2023,2023,changed,8.3.2,8.3.2,8,3,2,Opportunity to Score,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,1.1.4,1.1.4,1,1,4,Game Officials,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,12.1.1,12.1.1,12,1,1,Purpose,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,12.3,12.3,12,3,,Reviewable Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,retitled,12.7,12.7,12,7,,Overturning an On-Field Ruling,Overturning an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,12.7.1,12.7.1,12,7,1,Criterion for Overturn,Overturning an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,6.3.13,6.3.13,6,3,13,Fouls by Kicking Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,7.2.5,7.2.5,7,2,5,At Rest,Backward Pass and Fumble,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,7.3.12,7.3.12,7,3,12,Conduct During Legal Forward Pass Play,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,9.1.15,9.1.15,9,1,15,Horse-Collar Tackle,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,changed,9.1.6,9.1.6,9,1,6,Blocking Below the Waist,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,removed,9.3.5,9.3.5,9,3,5,Use of Hands or Arms by Defense: Passing Downs,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2022,2022,2022,moved,9.3.5,9.3.6,9,3,5,Blocking in the Back,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,1.2.4,1.2.4,1,2,4,Team Area and Coaching Box,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,1.3.2,1.3.2,1,3,2,Administration and Enforcement,The Ball,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,retitled,1.4.13,1.4.13,1,4,13,Referee Communication,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,12.3.8,12.3.8,12,3,8,Reviewable Fouls,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,2.15.1,2.15.1,2,15,1,,Hurdling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,2.6.1,2.6.1,2,6,1,,Deliberate Dead-Ball Advance,Definitions,https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,added,3.4.5,,3,4,5,,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,6.4.1,6.4.1,6,4,1,Interference With Opportunity,Opportunity To Catch a Kick,Kicks,https://collegefootballdigest.com/data/rule-changes
+2021,2021,2021,changed,7.1.6,7.1.6,7,1,6,Handing the Ball Forward,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,1.4.2,1.4.2,1,4,2,Players' Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,11.1.1,11.1.1,11,1,1,,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,added,11.1.2,,11,1,2,,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,2.20.1,2.20.1,2,20,1,,Penalty,Definitions,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,removed,2.27.12,2.27.12,2,27,12,Disqualified Player,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,added,2.27.12,,2,27,12,Disqualified Player and Ejected Player,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,retitled,3.1.1,3.1.1,3,1,1,"Pregame, First and Third Periods",Start of Each Period,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,6.1.11,6.1.11,6,1,11,Player Out Of Bounds,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,6.3.12,6.3.12,6,3,12,Out-of-Bounds Player,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,removed,6.3.14,6.3.14,6,3,14,Defensive Linemen on Place Kicks,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,added,6.3.14,,6,3,14,Defensive Linemen on Scrimmage Kick Plays,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,8.3.4,8.3.4,8,3,4,Fouls During a Try After a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,9.1.1,9.1.1,9,1,1,Flagrant Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,9.2.6,9.2.6,9,2,6,Ejected Players and Coaches,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,9.5.2,9.5.2,9,5,2,,Fighting,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,9.5.3,9.5.3,9,5,3,,Fighting,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2020,2020,2020,changed,9.6.1,9.6.1,9,6,1,Player Ejection,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,added,1.4.12,,1,4,12,"Coaches' Phones, Headsets and Communication Devices",Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,changed,12.4.3,12.4.3,12,4,3,Location,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,changed,12.6.1,12.6.1,12,6,1,Procedures,Reviewing an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,added,2.3.7,,2,3,7,Blind-Side Block,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,changed,3.3.7,3.3.7,3,3,7,Length of Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,added,9.1.18,,9,1,18,Blind-Side Block,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2019,2019,2019,added,9.1.9,,9,1,9,Roughing the Passer,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,removed,1.4.12,1.4.12,1,4,12,Coaches' Phones,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,1.4.8,1.4.8,1,4,8,Mandatory and Illegal Equipment Enforcement,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,4.2.3,4.2.3,4,2,3,Loose Ball Out of Bounds,Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,9.1.15,9.1.15,9,1,15,Horse Collar Tackle,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,9.1.2,9.1.2,9,1,2,Striking Fouls and Tripping,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,changed,9.1.6,9.1.6,9,1,6,Blocking Below the Waist,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2018,2017,2018,removed,9.1.9,9.1.9,9,1,9,Roughing the Passer,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,retitled,1.2.9,1.2.9,1,2,9,Field Surface,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,10.2.3,10.2.3,10,2,3,Postscrimmage Kick Enforcement,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,moved,12.3.6,12.3.5,12,3,6,Miscellaneous,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,moved,12.3.7,12.3.6,12,3,7,Limitations on Reviewable Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,added,12.3.8,,12,3,8,Reviewable Fouls,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.11.2,2.11.2,2,11,2,Muff,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,retitled,2.12.2,2.12.2,2,12,2,Goal Lines and Pylons,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.16.10,2.16.10,2,16,10,Scrimmage Kick Formation,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.16.2,2.16.2,2,16,2,Punt,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.16.6,2.16.6,2,16,6,Kickoff,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.18.2,2.18.2,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.25.6,2.25.6,2,25,6,Out-of-Bounds Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.25.8,2.25.8,2,25,8,Spot Where Run Ends,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.27.14,2.27.14,2,27,14,Defenseless Player,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.3.1,2.3.1,2,3,1,Blocking,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,removed,2.3.7,2.3.7,2,3,7,Low-Blocking Zone,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.30.2,2.30.2,2,30,2,Free Kick Play,Play Classification,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.30.3,2.30.3,2,30,3,Scrimmage Kick Play,Play Classification,Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,2.9.2,2.9.2,2,9,2,Forward Progress,"Forward, Beyond and Forward Progress",Definitions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,3.3.7,3.3.7,3,3,7,Length of Timeouts,Timeouts: Starting and Stopping the Clock,Periods Time Factors and Substitutions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,3.4.3,3.4.3,3,4,3,Unfair Clock Tactics,Delays/Clock Tactics,Periods Time Factors and Substitutions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,3.4.4,3.4.4,3,4,4,,Delays/Clock Tactics,Periods Time Factors and Substitutions,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,added,6.1.12,,6,1,12,Eligibility to Block,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,retitled,6.1.3,6.1.3,6,1,3,Touching and Recovery of a Free Kick; Illegal Touching,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.1.8,6.1.8,6,1,8,Fouls by Kicking Team,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.2.1,6.2.1,6,2,1,Kicking Team,Free Kick Out of Bounds,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.2.2,6.2.2,6,2,2,Receiving Team,Free Kick Out of Bounds,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.3.5,6.3.5,6,3,5,Catch or Recovery by Receiving Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.3.7,6.3.7,6,3,7,Out of Bounds Between Goal Lines or at Rest Inbounds,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.3.9,6.3.9,6,3,9,Touching Ground On or Behind Goal Line,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.4.1,6.4.1,6,4,1,Interference With Opportunity,Opportunity To Catch a Kick,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,6.5.1,6.5.1,6,5,1,Dead Where Caught,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,7.3.10,7.3.10,7,3,10,Ineligible Receiver Downfield,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,7.3.11,7.3.11,7,3,11,Illegal Touching,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,retitled,7.3.9,7.3.9,7,3,9,Pass Interference: Summary,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,8.3.1,8.3.1,8,3,1,How Scored,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,8.4.1,8.4.1,8,4,1,How Scored,Field Goal,Scoring,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,retitled,9.1.11,9.1.11,9,1,11,Leverage and Leaping,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.1.15,9.1.15,9,1,15,Horse Collar Tackle,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.1.3,9.1.3,9,1,3,With the Crown of the Helmet,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.1.4,9.1.4,9,1,4,,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.1.6,9.1.6,9,1,6,Blocking Below the Waist,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.2.5,9.2.5,9,2,5,Game Administration and Sideline Interference,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.2.6,9.2.6,9,2,6,Disqualified Players and Coaches,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.3.3,9.3.3,9,3,3,Holding and Use of Hands or Arms: Offense,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,changed,9.3.5,9.3.5,9,3,5,Use of Hands or Arms by Defense: Passing Downs,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2016,2016,2016–17,removed,9.3.7,9.3.7,9,3,7,When Ball Is Loose,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,1.4.5,1.4.5,1,4,5,"Jersey Design, Color and Numerals",Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,1.4.8,1.4.8,1,4,8,Mandatory and Illegal Equipment Enforcement,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,11.2.1,11.2.1,11,2,1,,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,added,2.10.2,,2,10,2,Personal Foul,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,added,2.10.3,,2,10,3,Flagrant Personal Foul,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,moved,2.10.4,2.10.2,2,10,4,Violation,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,2.11.4,2.11.4,2,11,4,Touching,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,2.11.5,2.11.5,2,11,5,Blocking a Scrimmage Kick,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,2.17.1,2.17.1,2,17,1,,The Neutral Zone,Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,2.25.1,2.25.1,2,25,1,Enforcement Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,3.1.1,3.1.1,3,1,1,First and Third Periods,Start of Each Period,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,3.2.2,3.2.2,3,2,2,Timing Adjustments,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,3.3.6,3.3.6,3,3,6,Violation Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,3.4.4,3.4.4,3,4,4,,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,6.3.9,6.3.9,6,3,9,Touching Ground On or Behind Goal Line,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,7.1.4,7.1.4,7,1,4,Offensive Team Requirements-At the Snap,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,9.1.11,9.1.11,9,1,11,"Leverage, Leaping and Landing",Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,9.1.8,9.1.8,9,1,8,Helmet and Face Mask Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,9.2.3,9.2.3,9,2,3,Unfair Acts,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,retitled,9.2.5,9.2.5,9,2,5,Game Administration and Sideline Interference,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,moved,9.2.7,1.4.14,9,2,7,Use of Tobacco,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,9.3.3,9.3.3,9,3,3,Holding and Use of Hands or Arms: Offense,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,changed,9.3.4,9.3.4,9,3,4,Holding and Use of Hands or Arms: Defense,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,removed,9.3.5,9.3.5,9,3,5,Player Restrictions,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,added,9.3.5,,9,3,5,Use of Hands or Arms by Defense: Passing Downs,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,added,9.3.6,,9,3,6,Blocking in the Back,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2015,2014,2015,moved,9.3.7,9.3.6,9,3,7,When Ball Is Loose,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,retitled,1.2.1,1.2.1,1,2,1,Dimensions and Markings,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,1.2.7,1.2.7,1,2,7,Line-to-Gain and Down Indicators,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,1.4.10,1.4.10,1,4,10,Prohibited Signal Devices,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,1.4.11,1.4.11,1,4,11,Prohibited Field Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,removed,1.4.5,1.4.5,1,4,5,Jersey Color and Design,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,1.4.5,,1,4,5,"Jersey Design, Color and Numerals",Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,1.4.8,1.4.8,1,4,8,Mandatory and Illegal Equipment Enforcement,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,10.1.7,10.1.7,10,1,7,Interval Fouls,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,retitled,10.2.2,10.2.2,10,2,2,Determining the Enforcement Spot and the Basic Spot,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,10.2.4,10.2.4,10,2,4,Fouls by Team A During Kicks,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,2.11.4,2.11.4,2,11,4,Touching,"Fumble, Muff; Batting and RULE 2 DEFINITIONS Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,removed,2.12.9,2.12.9,2,12,9,North-South Line,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,2.27.15,,2,27,15,Player In Bounds and Out Of Bounds,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,2.3.7,,2,3,7,Low-Blocking Zone,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,2.4.1,2.4.1,2,4,1,Possession,"Catch, Recovery, Possession",Definitions,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,3.2.5,,3,2,5,Minimum Time For A Play After Spiking The Ball,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,4.2.2,4.2.2,4,2,2,Held Ball Out of Bounds,Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,4.2.3,4.2.3,4,2,3,Loose Ball Out of Bounds,Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,5.1.3,5.1.3,5,1,3,Forward Progress,"A Series: Started, Broken, Renewed","Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,5.2.1,5.2.1,5,2,1,Foul During Free Kick Down,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,5.2.2,5.2.2,5,2,2,Penalty Resulting in New Series,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,6.1.11,6.1.11,6,1,11,Player Out Of Bounds,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,6.3.13,6.3.13,6,3,13,Fouls by Kicking Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,7.3.12,,7,3,12,Team B Personal Foul During Legal Forward Pass Play,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,7.3.4,7.3.4,7,3,4,Eligibility Lost by Going Out of Bounds,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,8.3.4,8.3.4,8,3,4,Fouls During a Try After a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,9.1.3,9.1.3,9,1,3,Helmet,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,9.1.4,9.1.4,9,1,4,Defenseless Player: Contact to Head or Neck Area,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,added,9.1.6,,9,1,6,Blocking Below the Waist,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,9.1.8,9.1.8,9,1,8,Helmet and Face Mask Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,9.2.3,9.2.3,9,2,3,Unfair Acts,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,changed,9.2.5,9.2.5,9,2,5,Game Administration Interference,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,removed,9.6.2,9.6.2,9,6,2,Initiating Contact/Targeting an Opponent,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2013,2013,2013–14,moved,9.6.2,9.6.3,9,6,2,Foul Not Called,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,1.4.1,1.4.1,1,4,1,Recommended Numbering,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,2.20.1,2.20.1,2,20,1,,Penalty,Definitions,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,added,3.3.9,,3,3,9,Helmet Comes Off--Timeout,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,3.4.4,3.4.4,3,4,4,,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,added,6.1.11,,6,1,11,Player Out Of Bounds,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,retitled,6.1.7,6.1.7,6,1,7,Ball Dead in End Zone,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,6.2.2,6.2.2,6,2,2,Receiving Team,Free Kick Out of Bounds,Kicks,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,8.3.1,8.3.1,8,3,1,How Scored,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,changed,8.6.2,8.6.2,8,6,2,Snap After a Touchback,Touchback,Scoring,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,added,9.1.17,,9,1,17,Continued Participation Without Helmet,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2012,2012,2012–13,retitled,9.4.2,9.4.2,9,4,2,Batting a Backward Pass in Flight,Batting and Kicking,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.1.3,1.1.3,1,1,3,Winning Team and Final Score,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.1.4,1.1.4,1,1,4,Game Officials,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.1.5,1.1.5,1,1,5,Team Captains,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.1.6,1.1.6,1,1,6,Persons Subject to the Rules,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.2.1,1.2.1,1,2,1,Dimensions,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.2.4,1.2.4,1,2,4,Team Area and Coaching Box,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.2.7,1.2.7,1,2,7,Line-to-Gain and Down Indicators,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.4.10,1.4.8,1,4,10,Prohibited Signal Devices,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,1.4.11,1.4.9,1,4,11,Prohibited Field Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,1.4.12,1.4.12,1,4,12,New Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,1.4.12,1.4.10,1,4,12,Coaches' Phones,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,1.4.13,,1,4,13,Referee Microphone,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.4.14,1.4.11,1,4,14,Use of Tobacco,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.4.3,1.4.4,1,4,3,Mandatory Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,1.4.4,,1,4,4,Specifications: Mandatory Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,retitled,1.4.5,1.4.3,1,4,5,Jersey Color and Design,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,1.4.6,1.4.6,1,4,6,Mandatory and Illegal Equipment Enforcement,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,1.4.6,,1,4,6,Optional Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,1.4.7,,1,4,7,Illegal Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,retitled,1.4.8,1.4.5,1,4,8,Mandatory and Illegal Equipment Enforcement,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,1.4.9,1.4.7,1,4,9,Coaches' Certification,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,10.1.3,10.1.3,10,1,3,Live-Ball Fouls by the Same Team,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,10.1.4,10.1.4,10,1,4,Offsetting Fouls,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,10.1.5,10.1.5,10,1,5,Dead-Ball Fouls,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,10.1.6,10.1.6,10,1,6,Live-Ball-Dead-Ball Fouls,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,10.2.3,,10,2,3,Postscrimmage Kick Enforcement,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,10.2.5,10.2.5,10,2,5,"Fouls During Or After A Touchdown, Field Goal or Try:",Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,11.2.2,11.2.2,11,2,2,,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,12.3.1,12.3.1,12,3,1,Scoring Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,12.3.5,12.3.5,12,3,5,Miscellaneous,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,2.10,2.10,2,10,,"Fumbling, Muffing, Batting, Touching or Blocking a Kick",Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.10,2.9,2,10,,Foul and Violation,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.10.1,2.9.1,2,10,1,Foul,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.10.2,2.9.2,2,10,2,Violation,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.11,,2,11,,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick","Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.11.1,2.10.1,2,11,1,Fumble,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.11.2,2.10.2,2,11,2,Muff,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.11.3,2.10.3,2,11,3,Batting,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.11.4,2.10.4,2,11,4,Touching,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.11.5,2.10.5,2,11,5,Blocking a Scrimmage Kick,"Fumble, Muff; Batting and Touching the Ball; Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12,2.11,2,12,,Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.1,2.11.1,2,12,1,Sidelines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.2,2.11.2,2,12,2,Goal Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.3,2.11.3,2,12,3,End Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.4,2.11.4,2,12,4,Boundary Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.5,2.11.5,2,12,5,Restraining Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.6,2.11.6,2,12,6,Yard Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.12.7,2.11.7,2,12,7,Hash Marks,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.12.8,2.11.8,2,12,8,Nine-Yard Marks,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.12.9,,2,12,9,North-South Line,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.13,2.12,2,13,,Handing the Ball,Handing the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.13.1,2.12.1,2,13,1,,Handing the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.14,2.13,2,14,,Huddle,Huddle,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.14.1,2.13.1,2,14,1,,Huddle,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,2.15,2.15,2,15,,Kicks,Hurdling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.15,2.14,2,15,,Hurdling,Hurdling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.15.1,2.14.1,2,15,1,,Hurdling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,2.16,2.16,2,16,,Loss of a Down,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.16,,2,16,,Kicks; Kicking the Ball,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,retitled,2.16.1,2.15.1,2,16,1,Kicking the Ball; Legal and Illegal Kicks,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.10,2.15.10,2,16,10,Scrimmage Kick Formation,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.2,2.15.2,2,16,2,Punt,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.3,2.15.3,2,16,3,Drop Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.4,2.15.4,2,16,4,Place Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.5,2.15.5,2,16,5,Free Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.16.6,2.15.6,2,16,6,Kickoff,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.16.7,2.15.7,2,16,7,Scrimmage Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.8,2.15.8,2,16,8,Return Kick,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.16.9,2.15.9,2,16,9,Field Goal Attempt,Kicks; Kicking the Ball,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.19.2,2.19.2,2,19,2,Forward and Backward Pass,Passes,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.2.4,2.2.4,2,2,4,When Ball Is Ready for Play,"The Ball: Live, Dead, Loose, Ready For Play",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.21.1,2.21.1,2,21,1,Scrimmage Down,Scrimmage,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.21.2,2.21.2,2,21,2,Scrimmage Line,Scrimmage,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.22.1,2.22.1,2,22,1,,Shift,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.24.1,2.24.1,2,24,1,Series,Series and Possession Series,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.25.1,2.25.1,2,25,1,Enforcement Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.25.2,2.25.2,2,25,2,Previous Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.25.7,2.25.7,2,25,7,Inbounds Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.27.14,,2,27,14,Defenseless Player,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.27.4,2.27.4,2,27,4,Lineman and Back,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.27.5,2.27.5,2,27,5,Passer,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.3.2,2.3.2,2,3,2,Below Waist,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.3.4,2.3.4,2,3,4,Block in the Back,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.3.6,2.3.6,2,3,6,Blocking Zone,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,retitled,2.30.4,2.30.4,2,30,4,Running Play and Run,Play Classification,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.31.6,,2,31,6,Side Zone,Field Areas,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.4,,2,4,,"Catch, Recovery, Possession","Catch, Recovery, Possession",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.4.2,2.2.6,2,4,2,Belongs To,"Catch, Recovery, Possession",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.4.3,2.2.7,2,4,3,"Catch, Interception, Recovery","Catch, Recovery, Possession",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.4.4,2.2.8,2,4,4,Simultaneous Catch or Recovery,"Catch, Recovery, Possession",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.5,2.4,2,5,,Clipping,Clipping,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.5.1,2.4.1,2,5,1,,Clipping,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,2.6,2.6,2,6,,Down and Between Downs,Deliberate Dead-Ball Advance,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.6,2.5,2,6,,Deliberate Dead-Ball Advance,Deliberate Dead-Ball Advance,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.6.1,2.5.1,2,6,1,,Deliberate Dead-Ball Advance,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,2.7,,2,7,,"Down, Between Downs and Loss of Down","Down, Between Downs and Loss of Down",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.7.1,2.6.1,2,7,1,Down,"Down, Between Downs and Loss of Down",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.7.2,2.6.2,2,7,2,Between Downs,"Down, Between Downs and Loss of Down",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.7.3,2.16.1,2,7,3,Loss of Down,"Down, Between Downs and Loss of Down",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.8,2.7,2,8,,Fair Catch,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.8.1,2.7.1,2,8,1,Fair Catch,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.8.2,2.7.2,2,8,2,Valid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,2.8.3,2.7.3,2,8,3,Invalid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.9,2.8,2,9,,"Forward, Beyond and Forward Progress","Forward, Beyond and Forward Progress",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.9.1,2.8.1,2,9,1,"Forward, Beyond","Forward, Beyond and Forward Progress",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,2.9.2,2.8.2,2,9,2,Forward Progress,"Forward, Beyond and Forward Progress",Definitions,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,3.2.3,3.2.3,3,2,3,Extension of Periods,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,3.4.4,,3,4,4,,Delays/Clock Tactics,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,3.5.3,,3,5,3,More Than Eleven Players on the Field,Substitutions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,4.2.1,4.2.1,4,2,1,Player Out of Bounds,Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,5.1.1,5.1.1,5,1,1,When To Award Series,"A Series: Started, Broken, Renewed","Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,5.2.3,5.2.3,5,2,3,Foul Before Change of Team Possession,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,5.2.7,5.2.7,5,2,7,Foul Between Series,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,6.1.10,,6,1,10,Illegal Wedge Formation,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,6.1.2,6.1.2,6,1,2,Free Kick Formation,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,6.1.8,6.1.8,6,1,8,Fouls by Kicking Team,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,6.1.9,,6,1,9,Foul Against Kicker,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,6.3.13,6.3.13,6,3,13,Fouls by Kicking Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,6.3.14,,6,3,14,Defensive Linemen on Place Kicks,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,6.5.2,6.5.2,6,5,2,No Advance,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,6.5.3,6.5.3,6,5,3,Invalid Signals,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,6.5.3,,6,5,3,Invalid Signals: Catch or Recovery,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,7.1.2,7.1.2,7,1,2,Not Outside an Inbounds Line,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,7.1.2,,7,1,2,Shift and False Start,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,7.1.3,7.1.3,7,1,3,Offensive Team Requirements,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,7.1.3,,7,1,3,Offensive Team Requirements-Prior to the Snap,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,7.1.4,7.1.4,7,1,4,Shifts and False Starts,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,7.1.4,,7,1,4,Offensive Team Requirements-At the Snap,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,7.1.5,7.1.5,7,1,5,Defensive Team Requirements,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,7.1.6,7.1.6,7,1,6,Handing the Ball Forward,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,7.3.2,7.3.2,7,3,2,Illegal Forward Pass,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,retitled,7.3.3,7.3.3,7,3,3,Eligibility To Touch Legal Forward Pass,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.2.1,8.2.1,8,2,1,How Scored,Touchdown,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.3.3,8.3.3,8,3,3,Fouls During a Try Before a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.3.4,8.3.4,8,3,4,Fouls During a Try After a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.4.2,8.4.2,8,4,2,Next Play,Field Goal,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.5.2,8.5.2,8,5,2,Kick After Safety,Safety,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,8.6.2,8.6.2,8,6,2,Snap After a Touchback,Touchback,Scoring,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,9.1,9.1,9,1,,Contact and Interference Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1,,9,1,,Personal Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.10,,9,1,10,Chop Blocking,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.11,,9,1,11,"Leverage, Leaping and Landing",Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.12,,9,1,12,Contact Against an Opponent Out of the Play,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.13,,9,1,13,Hurdling,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.14,,9,1,14,Contact Against the Snapper,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.15,,9,1,15,Horse Collar Tackle,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,9.1.16,9.1.4,9,1,16,Roughing or Running Into Kicker or Holder,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,9.1.2,9.1.2,9,1,2,Persons Subject to the Rules Restrictions,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.2,,9,1,2,Striking Fouls and Tripping,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,9.1.3,9.1.3,9,1,3,Targeting/Initiating Contact With the Crown of the Helmet,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.4,,9,1,4,Defenseless Player: Contact to Head or Neck Area,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,removed,9.1.5,9.1.5,9,1,5,Illegal Interference,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.5,,9,1,5,Clipping,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.7,,9,1,7,"Late Hit, Action Out of Bounds",Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.8,,9,1,8,Helmet and Face Mask Fouls,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.1.9,,9,1,9,Roughing the Passer,Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,9.2.3,9.2.3,9,2,3,Unfair Acts,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,9.2.4,9.2.4,9,2,4,Contacting an Official,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,moved,9.2.5,9.1.6,9,2,5,Game Administration Interference,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,added,9.2.6,,9,2,6,Disqualified Players,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2011,2010,2011–12,changed,9.4.1,9.4.1,9,4,1,Batting a Loose Ball,Batting and Kicking,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,1.1.6,1.1.6,1,1,6,Persons Subject to the Rules,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,1.4.3,1.4.3,1,4,3,Contrasting Colors,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,1.4.4,1.4.4,1,4,4,Mandatory Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,10.1.7,10.1.7,10,1,7,Interval Fouls,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,10.2.1,10.2.1,10,2,1,Enforcement Spots,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,10.2.2,10.2.2,10,2,2,Procedures,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,10.2.2,,10,2,2,Determining the Enforcement Spot,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,10.2.4,,10,2,4,Fouls by Team A During Kicks,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,10.2.5,,10,2,5,"Fouls During Or After A Touchdown, Field Goal or Try:",Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,10.2.6,10.2.3,10,2,6,Half-Distance Enforcement Procedures,Enforcement Procedures,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.1,11.1,11,1,,General Duties,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,11.1,,11,1,,Jurisdiction,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.1.3,11.1.3,11,1,3,Responsibilities,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.1.4,11.1.4,11,1,4,Equipment,Jurisdiction,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,retitled,11.2,11.2,11,2,,Responsibilities,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.2.1,11.2.1,11,2,1,,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,11.2.1,11.1.2,11,2,1,Number of Officials,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,11.2.2,11.2.2,11,2,2,Position,Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.3,11.3,11,3,,Umpire Basic Responsibilities,Umpire Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.3.1,11.3.1,11,3,1,,Umpire Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.3.2,11.3.2,11,3,2,Position,Umpire Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.4,11.4,11,4,,Linesman Basic Responsibilities,Linesman Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.4.1,11.4.1,11,4,1,,Linesman Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.4.2,11.4.2,11,4,2,Position,Linesman Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.5,11.5,11,5,,Line Judge Basic Responsibilities,Line Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.5.1,11.5.1,11,5,1,,Line Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.5.2,11.5.2,11,5,2,Position,Line Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.6,11.6,11,6,,Field Judge Basic Responsibilities,Field Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.6.1,11.6.1,11,6,1,,Field Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.6.2,11.6.2,11,6,2,Position,Field Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.7,11.7,11,7,,Side Judge Basic Responsibilities,Side Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.7.1,11.7.1,11,7,1,,Side Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.7.2,11.7.2,11,7,2,Position,Side Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.8,11.8,11,8,,Back Judge Basic Responsibilities,Back Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.8.1,11.8.1,11,8,1,,Back Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,11.8.2,11.8.2,11,8,2,Position,Back Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,12.1,12.1,12,1,,Definition,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,12.1,,12,1,,Purpose and Philosophy,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,12.1.1,12.1.1,12,1,1,Definition,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,12.1.1,,12,1,1,Purpose,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,12.1.2,,12,1,2,Philosophy,Purpose and Philosophy,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.2.1,12.2.1,12,2,1,Participation,Eligibility for Instant Replay,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.3.1,12.3.1,12,3,1,Scoring Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,12.3.3,,12,3,3,Dead Ball and Loose Ball,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,12.3.4,,12,3,4,Kicks,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.3.5,12.3.3,12,3,5,Miscellaneous,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,12.3.6,12.3.4,12,3,6,Limitations on Reviewable Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.4.2,12.4.2,12,4,2,Equipment,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.4.3,12.4.3,12,4,3,Location,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.6.2,12.6.2,12,6,2,Restrictions,Reviewing an On-field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,12.7.1,12.7.1,12,7,1,Criterion for Reversal,Reversing an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.11.1,2.11.1,2,11,1,Sidelines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.11.2,,2,11,2,Goal Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.11.3,,2,11,3,End Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.11.4,,2,11,4,Boundary Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,2.11.5,2.11.5,2,11,5,Out of Bounds Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.11.5,2.11.2,2,11,5,Restraining Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,2.11.6,2.11.3,2,11,6,Yard Lines,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,2.11.7,2.11.4,2,11,7,Inbounds Lines (Hash Marks),Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,2.11.8,2.11.6,2,11,8,Nine-Yard Marks,Lines,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.14.1,2.14.1,2,14,1,,Hurdling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.15.8,2.15.8,2,15,8,Return Kick,Kicks,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.18.2,2.18.2,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.2.6,2.2.6,2,2,6,Belongs To,"The Ball: Live, Dead, Loose",Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.2.7,2.2.7,2,2,7,"Catch, Interception, Recovery","The Ball: Live, Dead, Loose",Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.22.1,2.22.1,2,22,1,,Shift,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,2.24,2.24,2,24,,Spearing,Series and Possession Series,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.24,,2,24,,Series and Possession Series,Series and Possession Series,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.24.1,2.24.1,2,24,1,Series,Series and Possession Series,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.24.2,,2,24,2,Possession Series,Series and Possession Series,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.25.10,2.25.10,2,25,10,Basic Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.25.11,2.25.11,2,25,11,Postscrimmage Kick Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.25.9,2.25.9,2,25,9,Spot Where Kick Ends,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.27.1,2.27.1,2,27,1,Teams A and B,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.28.1,2.28.1,2,28,1,,Tripping,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.3.2,2.3.2,2,3,2,Below Waist,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.3.3,2.3.3,2,3,3,Chop Block,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.3.4,2.3.4,2,3,4,Block in the Back,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.3.6,,2,3,6,Blocking Zone,Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.31.2,2.31.2,2,31,2,Field of Play,Field Areas,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.31.3,2.31.3,2,31,3,End Zones,Field Areas,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.31.5,2.31.5,2,31,5,Playing Enclosure,Field Areas,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.33,,2,33,,Three-and-One Principle,Three-and-One Principle,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.33.1,,2,33,1,,Three-and-One Principle,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.34,,2,34,,Tackle Box,Tackle Box,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.34.1,,2,34,1,,Tackle Box,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.4.1,2.4.1,2,4,1,,Clipping,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.6.1,2.6.1,2,6,1,Down,Down and Between Downs,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.6.2,,2,6,2,Between Downs,Down and Between Downs,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.7.2,2.7.2,2,7,2,Valid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,2.7.3,2.7.3,2,7,3,Invalid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,2.9.2,,2,9,2,Violation,Foul and Violation,Definitions,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.2.3,3.2.3,3,2,3,Extension of Periods,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,3.2.5,3.2.5,3,2,5,When Clock Starts,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,3.2.6,3.2.6,3,2,6,When Clock Stops,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,3.3,3.3,3,3,,Timeouts How Charged,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,3.3,,3,3,,Timeouts: Starting and Stopping the Clock,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,3.3.1,3.3.1,3,3,1,,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.3.1,3.3.2,3,3,1,Timeout,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,3.3.2,,3,3,2,Starting and Stopping the Clock,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,retitled,3.3.3,3.3.3,3,3,3,Suspending the Game,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.3.6,3.3.6,3,3,6,Violation Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.3.7,3.3.7,3,3,7,Length of Timeouts,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.3.8,3.3.8,3,3,8,Referee's Notification,Timeouts: Starting and Stopping the Clock,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,3.4.3,3.4.3,3,4,3,Unfair Clock Tactics,Delays,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,4.2.2,4.2.2,4,2,2,Held Ball Out of Bounds,Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,5.2.3,5.2.3,5,2,3,Foul Before Change of Team Possession,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,5.2.4,5.2.4,5,2,4,Foul After Change of Team Possession,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,5.2.7,5.2.7,5,2,7,Foul Between Series,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,removed,5.2.9,5.2.9,5,2,9,Fouls During a Loose Ball,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,moved,5.2.9,5.2.10,5,2,9,Rule Decisions Final,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,6.1.2,6.1.2,6,1,2,Free Kick Formation,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,6.1.7,6.1.7,6,1,7,Touching Ground On or Behind Goal Line,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,6.3.11,6.3.11,6,3,11,Loose Behind the Goal Line,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,7.2.1,7.2.1,7,2,1,During Live Ball,Backward Pass and Fumble,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,7.2.2,7.2.2,7,2,2,Caught or Recovered,Backward Pass and Fumble,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,7.2.4,7.2.4,7,2,4,Out of Bounds,Backward Pass and Fumble,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,7.3.10,7.3.10,7,3,10,Ineligible Receiver Downfield,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,7.3.6,7.3.6,7,3,6,Complete Pass,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,8.2.1,8.2.1,8,2,1,How Scored,Touchdown,Scoring,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,8.3.2,8.3.2,8,3,2,Opportunity to Score,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,8.5.1,8.5.1,8,5,1,How Scored,Safety,Scoring,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,8.6.1,8.6.1,8,6,1,When Declared,Touchback,Scoring,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,retitled,9.2,9.2,9,2,,Unsportsmanlike Conduct Fouls,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,9.2.3,9.2.3,9,2,3,Unfair Acts,Unsportsmanlike Conduct Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,9.3.1,9.3.1,9,3,1,Who May Block,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,9.3.2,9.3.2,9,3,2,Interfering for or Helping the Ball Carrier or Passer,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,9.3.3,9.3.3,9,3,3,Use of Hands or Arms by Offense,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,changed,9.4.2,9.4.2,9,4,2,Batting a Backward Pass,Batting and Kicking,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,9.6,,9,6,,Flagrant Personal Fouls,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,9.6.1,,9,6,1,Player Ejection,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,9.6.2,,9,6,2,Initiating Contact/Targeting an Opponent,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2009,2009,2009–10,added,9.6.3,,9,6,3,Foul Not Called,Flagrant Personal Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,1.1.1,1.1.1,1,1,1,,General Provisions The Game,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,1.1.5,1.1.5,1,1,5,Team Captains,General Provisions The Game,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,1.3.2,1.3.2,1,3,2,Administration and Enforcement,The Ball Specifications,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,10.1.4,10.1.4,10,1,4,Offsetting Fouls,Penalties Completed How and When Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,10.1.6,10.1.6,10,1,6,Live-BallDead-Ball Fouls,Penalties Completed How and When Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,10.1.7,10.1.7,10,1,7,Interval Fouls,Penalties Completed How and When Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,10.2.2,10.2.2,10,2,2,Procedures,Enforcement Procedures Spots,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,11.8.1,11.8.1,11,8,1,,Back Judge Basic Responsibilities,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,12.3.3,12.3.3,12,3,3,Miscellaneous,"Reviewable Plays Side Line, Goal Line, End Line",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,retitled,12.3.4,12.3.4,12,3,4,Limitations on Reviewable Plays,"Reviewable Plays Side Line, Goal Line, End Line",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,12.5.2,12.5.2,12,5,2,When to Stop a Game,Initiating the Replay Process Game Stop,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,12.6.2,12.6.2,12,6,2,Time Restrictions,Reviewing an On-field Ruling Procedures,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.13.1,2.13.1,2,13,1,,Huddle,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.15.9,2.15.9,2,15,9,Field Goal Attempt,Kicks Legal and Illegal Kicks,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.2.4,2.2.4,2,2,4,When Ball Is Ready for Play,"The Ball: Live, Dead, Loose Live Ball",Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.27.1,2.27.1,2,27,1,,Team and Player Designations Teams A and B,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,retitled,2.27.7,2.27.7,2,27,7,Runner and Ball Carrier,Team and Player Designations Teams A and B,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.29.2,2.29.2,2,29,2,Play Clock,Timing Devices Game Clock,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.3.3,2.3.3,2,3,3,Chop Block,Blocking Blocking,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.30.3,2.30.3,2,30,3,Scrimmage Kick Play,Play Classification Forward Pass Play,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.30.4,2.30.4,2,30,4,Running Play,Play Classification Forward Pass Play,Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,2.8.2,2.8.2,2,8,2,Forward Progress,"Forward, Beyond and Forward Progress Forward, Beyond",Definitions,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,3.2.4,3.2.4,3,2,4,Timing Devices,Playing Time and Intermissions Length of Periods and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,3.4.2,3.4.2,3,4,2,Illegal Delay of the Game,Delays Delaying the Start of a Half,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,4.1.1,4.1.1,4,1,1,Dead Ball Becomes Alive,Ball in PlayDead Ball,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,4.1.3,4.1.3,4,1,3,Ball Declared Dead,Ball in PlayDead Ball,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,4.1.4,4.1.4,4,1,4,Ball Ready for Play,Ball in PlayDead Ball,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,4.1.5,4.1.5,4,1,5,Play-Clock Count,Ball in PlayDead Ball,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,4.2.4,4.2.4,4,2,4,Out of Bounds at Forward Point,Out of Bounds Player Out of Bounds,"Ball in Play, Dead Ball, Out of Bounds",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,5.2.7,5.2.7,5,2,7,Foul Between Series,Down and Possession After a Penalty Foul During Free Kick Down,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,6.1.3,6.1.3,6,1,3,Touching and Recovery of a Free Kick,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,added,6.1.8,,6,1,8,Fouls By Kicking Team,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,added,6.3.13,,6,3,13,Fouls By Kicking Team,Scrimmage Kicks Behind the Neutral Zone,Kicks,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,6.3.5,6.3.5,6,3,5,Catch or Recovery by Receiving Team,Scrimmage Kicks Behind the Neutral Zone,Kicks,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,6.5.1,6.5.1,6,5,1,,Fair Catch Dead Where Caught,Kicks,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,7.3.2,7.3.2,7,3,2,Illegal Forward Pass,Forward Pass Legal Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,7.3.7,7.3.7,7,3,7,Incompleted Pass,Forward Pass Legal Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,8.3.3,8.3.3,8,3,3,Fouls During a Try Before a Change of Team Possession,Try Down How Scored,Scoring,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,8.3.4,8.3.4,8,3,4,Fouls During a Try After a Change of Team Possession,Try Down How Scored,Scoring,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,8.3.5,8.3.5,8,3,5,Fouls After a Try,Try Down How Scored,Scoring,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,added,9.1.3,,9,1,3,Initiating Contact/Targeting an Opponent,Contact and Interference Fouls Flagrant Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,moved,9.1.4,9.1.3,9,1,4,Roughing or Running Into Kicker or Holder,Contact and Interference Fouls Flagrant Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,9.1.5,9.1.4,9,1,5,Illegal Interference,Contact and Interference Fouls Flagrant Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,9.1.6,9.1.5,9,1,6,Game Administration Interference,Contact and Interference Fouls Flagrant Fouls,Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2008,2008,2008,changed,9.3.6,9.3.6,9,3,6,When Ball Is Loose,"Blocking, Use of Hands or Arms Who May Block",Conduct of Players and Others Subject to the Rules,https://collegefootballdigest.com/data/rule-changes
+2007,2007,2007,changed,1.3.2,1.3.2,1,3,2,Administration and Enforcement,The Ball Specifications,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2007,2007,2007,changed,12.5.2,12.5.2,12,5,2,When to Stop a Game,Initiating the Replay Process Game Stop,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2007,2007,2007,changed,2.25.11,2.25.11,2,25,11,Postscrimmage Kick Spot,Spots Enforcement Spot,Definitions,https://collegefootballdigest.com/data/rule-changes
+2007,2007,2007,changed,3.2.5,3.2.5,3,2,5,When Clock Starts,Playing Time and Intermissions Length of Periods and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2007,2007,2007,changed,8.3.5,8.3.5,8,3,5,Fouls After a Try,Try Down How Scored,Scoring,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,1.4.9,1.4.9,1,4,9,Prohibited Field Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12,,12,,,Instant Replay,,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.1,,12,1,,Definition,Definition,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.1.1,,12,1,1,Definition,Definition,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.2,,12,2,,Eligibility for instant replay,Eligibility for instant replay,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.2.1,,12,2,1,Participation,Eligibility for instant replay,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.3,,12,3,,Reviewable Plays,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.3.1,,12,3,1,"Side Line, Goal Line, End Line",Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.3.2,,12,3,2,Passes,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.3.3,,12,3,3,Miscellaneous,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.3.4,,12,3,4,Plays Not Reviewable,Reviewable Plays,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.4,,12,4,,"Instant Replay Personnel, Equipment and Location","Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.4.1,,12,4,1,Personnel,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.4.2,,12,4,2,Equipment,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.4.3,,12,4,3,Location,"Instant Replay Personnel, Equipment and Location",Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.5,,12,5,,Initiating the Replay Process,Initiating the Replay Process,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.5.1,,12,5,1,Game Stop,Initiating the Replay Process,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.5.2,,12,5,2,When to Stop a Game,Initiating the Replay Process,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.6,,12,6,,Reviewing an On-field Ruling,Reviewing an On-field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.6.1,,12,6,1,Procedures,Reviewing an On-field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.6.2,,12,6,2,Time Restrictions,Reviewing an On-field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.7,,12,7,,Reversing an On-Field Ruling,Reversing an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,added,12.7.1,,12,7,1,Criterion for Reversal,Reversing an On-Field Ruling,Instant Replay,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,2.10.3,2.10.3,2,10,3,Batting,"Fumbling, Muffing, Batting, Touching or Blocking a Kick",Definitions,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,2.18.2,2.18.2,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,2.2.7,2.2.7,2,2,7,"Catch, Interception, Recovery","The Ball: Live, Dead, Loose",Definitions,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,3.2.5,3.2.5,3,2,5,When Clock Starts,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,3.3.6,3.3.6,3,3,6,Violation Timeouts,Timeouts,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,retitled,8.3.3,8.3.3,8,3,3,Fouls During a Try Before a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,retitled,8.3.4,8.3.4,8,3,4,Fouls During a Try After a Change of Team Possession,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2006,2006,2006,changed,8.3.5,8.3.5,8,3,5,Fouls After a Try,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,11.1.4,11.1.4,11,1,4,Equipment,General Duties,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,added,2.18.2,,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,2.19.4,2.19.4,2,19,4,Catchable Forward Pass,Passes,Definitions,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,2.24.1,2.24.1,2,24,1,,Spearing,Definitions,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,2.31.4,2.31.4,2,31,4,Playing Surface,Field Areas,Definitions,https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,5.1.1,5.1.1,5,1,1,When to Award Series,"A Series: Started, Broken, Renewed","Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2005,2005,2005,changed,7.3.4,7.3.4,7,3,4,Eligibility Lost by Going Out of Bounds,Forward Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,retitled,1.2.9,1.2.9,1,2,9,Field Areas,The Field,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,11.7.1,11.7.1,11,7,1,Basic Responsibilities,Side Judge,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,11.8.1,11.8.1,11,8,1,Basic Responsibilities,Back Judge,The Officials: Jurisdiction and Duties,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,removed,2.18.2,2.18.2,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,3.2.4,3.2.4,3,2,4,Timing Devices,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,3.3.4,3.3.4,3,3,4,Charged Team Timeouts,Timeouts,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,3.3.7,3.3.7,3,3,7,Length of Timeouts,Timeouts,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,6.2.1,6.2.1,6,2,1,Kicking Team,Free Kick Out of Bounds,Kicks,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,6.3.6,6.3.6,6,3,6,Catch or Recovery by Kicking Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2004,2004,2004,changed,8.5.1,8.5.1,8,5,1,How Scored,Safety,Scoring,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,1.1.5,1.1.5,1,1,5,Team Captains,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,2.28.1,2.28.1,2,28,1,,Tripping,Definitions,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,removed,2.7.3,2.7.3,2,7,3,Illegal Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,moved,2.7.3,2.7.4,2,7,3,Invalid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,3.2.5,3.2.5,3,2,5,When Clock Starts,Playing Time and Intermissions,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.1.3,6.1.3,6,1,3,Free Kick Recovery,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.1.4,6.1.4,6,1,4,Forced Touching Disregarded,Free Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.3.11,6.3.11,6,3,11,Loose Behind the Goal Line,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.3.3,6.3.3,6,3,3,All Become Eligible,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.3.6,6.3.6,6,3,6,Catch or Recovery by Kicking Team,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.3.9,6.3.9,6,3,9,Touching Ground On or Behind Goal Line,Scrimmage Kicks,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.5.1,6.5.1,6,5,1,Dead Where Caught,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.5.2,6.5.2,6,5,2,No Advance,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.5.3,6.5.3,6,5,3,Invalid Signals,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2003,2003,2003,changed,6.5.4,6.5.4,6,5,4,Illegal Block or Contact,Fair Catch,Kicks,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,1.4.4,1.4.4,1,4,4,Mandatory Equipment,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,10.1.2,10.1.2,10,1,2,Simultaneous With Snap,Penalties Completed,Penalty Enforcement,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.18.1,2.18.1,2,18,1,Encro a chment,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.25.7,2.25.7,2,25,7,Inbounds Spot,Spots,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.27.10,2.27.10,2,27,10,Replaced Player,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.27.4,2.27.4,2,27,4,Lineman and Back,Team and Player Designations,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.5.1,2.5.1,2,5,1,,Deliberate Dead-Ball Advance,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,2.7.2,2.7.2,2,7,2,Valid Signal,Fair Catch,Definitions,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,5.2.10,5.2.10,5,2,10,Rule Decisions Final,Down and Possession After a Penalty,"Series of Downs, Line to Gain",https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,7.1.2,7.1.2,7,1,2,Not Outside an Inbounds Line,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,7.3.2,7.3.2,7,3,2,Illegal Forward Pass,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,retitled,7.3.5,7.3.5,7,3,5,Eligibility Gained or Regained,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,8.3.5,8.3.5,8,3,5,Fouls After a Try,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,retitled,9.3,9.3,9,3,,"Blocking, Use of Hands or Arms","Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to Rules,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,9.3.6,9.3.6,9,3,6,When Ball Is Loose,"Blocking, Use of Hands or Arms",Conduct of Players and Others Subject to Rules,https://collegefootballdigest.com/data/rule-changes
+2002,2002,2002,changed,9.5.1,9.5.1,9,5,1,,Fighting,Conduct of Players and Others Subject to Rules,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,1.1.6,1.1.6,1,1,6,Persons Subject to the Rules,General Provisions,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,1.4.11,1.4.11,1,4,11,Use of To bacco,Players and Playing Equipment,"The Game, Field, Players and Equipment",https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,2.14.1,2.14.1,2,14,1,,Hurd ling,Definitions,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,added,2.18.2,,2,18,2,Offside,Encroachment and Offside,Definitions,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,2.2.3,2.2.3,2,2,3,Loose Ball,"The Ball: Live, Dead, Loose",Definitions,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,3.3.7,3.3.7,3,3,7,Length of Timeouts,Timeouts,"Periods, Time Factors and Substitutions",https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,7.1.2,7.1.2,7,1,2,Not Outside an Inbounds Line,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,moved,7.1.4,7.1.5,7,1,4,Shifts and False Starts,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,moved,7.1.5,7.1.4,7,1,5,Defensive Team Requirements,The Scrimmage,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,7.3.11,7.3.11,7,3,11,Illegal Touching,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,7.3.2,7.3.2,7,3,2,Illegal Forward Pass,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,7.3.5,7.3.5,7,3,5,Eligibility Regained,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,7.3.8,7.3.8,7,3,8,Illegal Contact and Pass Interfe rence,Forw a rd Pass,Snapping and Passing the Ball,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,8.1.1,8.1.1,8,1,1,Scoring Plays,Value of Scores,Scoring,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,8.1.2,8.1.2,8,1,2,For feited Games,Value of Scores,Scoring,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,8.2.1,8.2.1,8,2,1,How Scored,Touchdown,Scoring,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,8.3.6,8.3.6,8,3,6,Next Play,Try Down,Scoring,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,9.2.3,9.2.3,9,2,3,Unfair Acts,Noncontact Fouls,Conduct of Players and Others Subject to Rules,https://collegefootballdigest.com/data/rule-changes
+2001,2001,2001,changed,9.3.6,9.3.6,9,3,6,When Ball Is Loose,"Blocking, Use of Hand and Arm",Conduct of Players and Others Subject to Rules,https://collegefootballdigest.com/data/rule-changes

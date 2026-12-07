@@ -1,0 +1,5 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+golf-2f46e0b216beaf,golf,2019,2019,pace,search limit,5,3,-2,minutes
+golf-e11eba655af14c,golf,2019,2019,scoring,added penalty strokes,1,0,-1,strokes
+pga-tour-50b6206c7e5dbd,pga-tour,2026,2026,eligibility,full-status ranking cutoff,125,100,-25,rank
+pga-tour-2ea47f9a450cf3,pga-tour,2026,2026,eligibility,Korn Ferry Tour cards,30,20,-10,cards

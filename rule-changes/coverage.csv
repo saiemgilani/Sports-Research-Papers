@@ -1,0 +1,1185 @@
+competition_id,competition,priority,year,catalog_status,changes,playing_entries,governance_entries,prior_rule_described,companion_rows,source_ids
+ncaa-football,NCAA football,primary,1990,partial,2,2,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1991,partial,2,2,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1992,partial,1,1,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1993,partial,1,1,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1994,no_curated_rows,0,0,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1995,partial,2,2,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1996,partial,1,1,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1997,partial,2,2,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1998,partial,2,2,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,1999,partial,1,1,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2000,partial,1,1,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2001,partial,1,1,0,0,19,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2002,no_curated_rows,0,0,0,0,16,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2003,partial,1,1,0,0,15,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2004,partial,1,1,0,0,10,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2005,partial,1,1,0,0,7,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2006,partial,1,1,0,0,31,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2007,no_curated_rows,0,0,0,0,5,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2008,partial,2,2,0,0,45,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2009,no_curated_rows,0,0,0,0,133,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2010,no_curated_rows,0,0,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2011,partial,1,1,0,0,161,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2012,no_curated_rows,0,0,0,0,11,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2013,partial,1,1,0,0,35,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2014,no_curated_rows,0,0,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2015,no_curated_rows,0,0,0,0,28,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2016,no_curated_rows,0,0,0,0,48,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2017,no_curated_rows,0,0,0,0,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2018,partial,3,2,1,1,8,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2019,no_curated_rows,0,0,0,0,7,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2020,no_curated_rows,0,0,0,0,17,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2021,partial,1,0,1,1,9,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2022,no_curated_rows,0,0,0,0,13,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2023,partial,4,3,1,3,9,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2024,partial,9,3,6,7,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2025,partial,7,2,5,6,0,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+ncaa-football,NCAA football,primary,2026,partial,7,5,2,3,25,"cfb_2023,cfb_2024,cfb_2025,cfb_2026,cfb_current,cfb_diff,cfb_history,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_2025_window,ncaa_fb_staff24,ncaa_history,ncaa_house25,ncaa_house_csc,ncaa_redshirt18,ncaa_transfer24,ncaa_transfer_windows24,ncaa_transfer_windows26"
+nfl,NFL,primary,1990,partial,1,1,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1991,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1992,partial,1,1,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1993,partial,1,0,1,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1994,partial,3,2,1,2,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1995,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1996,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1997,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1998,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,1999,partial,1,1,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2000,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2001,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2002,partial,1,1,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2003,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2004,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2005,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2006,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2007,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2008,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2009,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2010,partial,1,1,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2011,partial,4,2,2,2,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2012,partial,2,2,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2013,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2014,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2015,partial,1,1,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2016,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2017,partial,1,1,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2018,partial,2,2,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2019,partial,1,1,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2020,partial,5,1,4,5,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2021,partial,3,1,2,3,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2022,partial,4,1,3,4,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2023,no_curated_rows,0,0,0,0,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2024,partial,3,2,1,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2025,partial,2,2,0,2,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+nfl,NFL,primary,2026,partial,4,4,0,1,0,"nfl_2026,nfl_cba11,nfl_cba20,nfl_cba20_summary,nfl_cba20_terms,nfl_history,nfl_ownership,nfl_practice11,nfl_recent,nfl_rost22,nflpa_1990s"
+ncaa-mbb,NCAA men's basketball,primary,1990,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1991,partial,2,2,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1992,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1993,partial,5,5,0,2,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1994,partial,3,3,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1995,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1996,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1997,partial,2,2,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1998,partial,1,1,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,1999,partial,4,4,0,2,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2000,partial,2,2,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2001,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2002,partial,4,4,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2003,partial,3,3,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2004,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2005,partial,3,3,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2006,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2007,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2008,partial,2,2,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2009,partial,5,5,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2010,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2011,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2012,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2013,partial,3,3,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2014,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2015,partial,10,10,0,3,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2016,partial,2,2,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2017,partial,2,2,0,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2018,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2019,partial,3,2,1,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2020,partial,1,1,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2021,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2022,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2023,partial,2,1,1,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2024,partial,3,0,3,3,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2025,partial,2,1,1,1,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-mbb,NCAA men's basketball,primary,2026,no_curated_rows,0,0,0,0,0,"house_limit_chart,mbb_2025,mbb_history,ncaa_agent_lsd,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_mbb_agents,ncaa_transfer_windows24"
+ncaa-wbb,NCAA women's basketball,primary,1990,partial,3,3,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1991,partial,3,3,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1992,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1993,partial,3,3,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1994,partial,4,4,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1995,partial,2,2,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1996,partial,2,2,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1997,partial,2,2,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1998,partial,2,2,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,1999,partial,2,2,0,1,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2000,partial,6,6,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2001,partial,6,6,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2002,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2003,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2004,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2005,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2006,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2007,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2008,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2009,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2010,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2011,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2012,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2013,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2014,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2015,partial,4,4,0,2,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2016,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2017,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2018,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2019,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2020,committee_reported_no_changes,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2021,partial,13,13,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2022,committee_reported_no_changes,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2023,partial,10,9,1,1,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2024,partial,7,3,4,3,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2025,partial,12,11,1,1,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+ncaa-wbb,NCAA women's basketball,primary,2026,committee_reported_no_changes,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25,ncaa_transfer_windows24,wbb_history,wbb_rules"
+nba,NBA,primary,1990,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1991,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1992,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1993,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1994,partial,2,2,0,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1995,partial,1,0,1,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1996,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1997,partial,2,2,0,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1998,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,1999,partial,1,0,1,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2000,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2001,partial,3,3,0,2,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2002,partial,1,1,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2003,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2004,partial,1,1,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2005,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2006,partial,1,0,1,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2007,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2008,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2009,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2010,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2011,partial,1,0,1,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2012,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2013,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2014,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2015,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2016,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2017,partial,1,0,1,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2018,partial,1,1,0,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2019,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2020,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2021,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2022,partial,1,1,0,1,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2023,partial,5,2,3,5,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2024,partial,2,1,1,2,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2025,partial,1,1,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+nba,NBA,primary,2026,no_curated_rows,0,0,0,0,0,"nba_2017,nba_2023,nba_2024,nba_bri11,nba_cba101,nba_cba23,nba_cba95,nba_cba99,nba_draft_age06,nba_heave,nba_history,nba_ref,nba_take"
+wnba,WNBA,primary,1990,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1991,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1992,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1993,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1994,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1995,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1996,out_of_scope_in_year,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1997,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1998,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,1999,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2000,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2001,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2002,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2003,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2004,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2005,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2006,partial,2,2,0,2,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2007,partial,3,3,0,1,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2008,partial,3,3,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2009,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2010,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2011,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2012,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2013,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2014,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2015,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2016,partial,4,4,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2017,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2018,partial,4,3,1,2,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2019,partial,2,2,0,1,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2020,partial,3,0,3,2,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2021,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2022,no_curated_rows,0,0,0,0,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2023,partial,5,5,0,3,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2024,partial,2,2,0,2,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2025,partial,2,2,0,2,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+wnba,WNBA,primary,2026,partial,5,0,5,3,0,"wnba_2016,wnba_2018,wnba_2019,wnba_2023,wnba_2024,wnba_2025,wnba_2026,wnba_cba20,wnba_cba20_summary,wnba_cba26,wnba_cba26_signed,wnba_fa26,wnba_history,wnba_pay20,wnba_rules"
+nhl,NHL,primary,1990,partial,4,3,1,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1991,partial,6,6,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1992,partial,7,7,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1993,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1994,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1995,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1996,partial,3,3,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1997,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1998,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1999,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2000,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2001,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2002,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2003,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2004,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2005,partial,10,9,1,5,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2006,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2007,partial,4,4,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2008,partial,3,3,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2009,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2010,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2011,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2012,partial,4,2,2,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2013,partial,7,7,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2014,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2015,partial,4,4,0,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2016,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2017,partial,3,3,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2018,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2019,partial,6,6,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2020,partial,1,1,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2021,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2022,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2023,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2024,partial,5,5,0,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2025,partial,5,4,1,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2026,partial,6,1,5,5,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+pwhl,PWHL,primary,1990,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1991,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1992,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1993,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1994,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1995,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1996,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1997,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1998,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1999,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2000,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2001,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2002,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2003,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2004,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2005,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2006,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2007,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2008,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2009,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2010,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2011,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2012,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2013,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2014,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2015,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2016,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2017,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2018,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2019,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2020,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2021,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2022,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2023,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2024,partial,14,11,3,1,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2025,partial,2,2,0,1,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2026,partial,7,4,3,4,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+phf,NWHL (2015) / PHF,primary,1990,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1991,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1992,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1993,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1994,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1995,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1996,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1997,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1998,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1999,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2000,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2001,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2002,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2003,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2004,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2005,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2006,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2007,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2008,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2009,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2010,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2011,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2012,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2013,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2014,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2015,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2016,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2017,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2018,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2019,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2020,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2021,partial,7,7,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2022,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2023,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2024,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2025,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2026,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+cwhl,Canadian Women's Hockey League,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2004,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2005,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2006,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2007,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2008,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2009,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2010,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2011,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2012,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2013,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2014,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2015,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2016,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2017,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2018,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2019,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2020,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2021,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2022,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2023,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2024,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2025,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2026,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1990,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1991,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1992,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1993,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1994,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1995,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1996,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1997,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1998,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1999,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2000,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2001,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2002,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2003,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2004,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2005,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2006,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2007,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2008,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2009,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2010,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2011,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2012,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2013,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2014,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2015,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2016,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2017,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2018,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2019,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2020,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2021,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2022,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2023,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2024,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2025,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2026,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2004,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2005,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2006,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2007,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2008,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2009,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2010,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2011,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2012,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2013,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2014,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2015,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2016,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2017,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2018,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2019,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2020,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2021,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2022,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2023,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2024,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2025,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2026,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2004,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2005,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2006,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2007,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2008,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2009,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2010,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2011,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2012,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2013,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2014,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2015,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2016,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2017,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2018,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2019,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2020,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2021,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2022,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2023,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2024,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2025,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2026,out_of_scope_in_year,0,0,0,0,0,
+mlb,MLB,primary,1990,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1991,partial,1,1,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1992,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1993,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1994,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1995,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1996,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1997,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1998,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,1999,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2000,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2001,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2002,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2003,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2004,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2005,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2006,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2007,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2008,partial,1,1,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2009,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2010,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2011,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2012,partial,1,0,1,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2013,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2014,partial,2,2,0,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2015,partial,4,4,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2016,partial,1,1,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2017,partial,1,0,1,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2018,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2019,no_curated_rows,0,0,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2020,partial,4,3,1,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2021,partial,1,0,1,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2022,partial,12,3,9,9,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2023,partial,8,6,2,5,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2024,partial,5,5,0,3,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2025,partial,2,2,0,0,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+mlb,MLB,primary,2026,partial,1,1,0,1,0,"mlb_2020,mlb_2022,mlb_2023,mlb_2024,mlb_2025,mlb_abs,mlb_book,mlb_cba17,mlb_cba22,mlb_cbt,mlb_dh20,mlb_draft22,mlb_history,mlb_nohit,mlb_pool12,mlb_position,mlb_postseason22,mlb_replay,mlb_replay15,mlb_roster20,mlb_roster21,mlb_runner"
+ncaa-baseball,NCAA baseball,primary,1990,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1991,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1992,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1993,partial,1,1,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1994,partial,1,1,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1995,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1996,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1997,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1998,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,1999,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2000,partial,1,1,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2001,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2002,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2003,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2004,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2005,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2006,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2007,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2008,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2009,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2010,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2011,partial,1,1,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2012,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2013,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2014,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2015,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2016,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2017,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2018,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2019,partial,1,1,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2020,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2021,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2022,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2023,no_curated_rows,0,0,0,0,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2024,partial,2,0,2,2,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2025,partial,18,18,0,2,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-baseball,NCAA baseball,primary,2026,partial,1,0,1,1,0,"bb_1993,bb_1994,bb_2000,bb_2019,bb_bats,bb_communication,bb_rules,bb_tech,house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_fb_staff24,ncaa_house25"
+ncaa-softball,NCAA softball,secondary,1990,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1991,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1992,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1993,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1994,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1995,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1996,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1997,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1998,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,1999,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2000,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2001,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2002,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2003,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2004,partial,1,1,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2005,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2006,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2007,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2008,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2009,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2010,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2011,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2012,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2013,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2014,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2015,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2016,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2017,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2018,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2019,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2020,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2021,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2022,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2023,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2024,partial,2,1,1,1,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2025,no_curated_rows,0,0,0,0,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+ncaa-softball,NCAA softball,secondary,2026,partial,11,10,1,1,0,"house_limit_chart,ncaa_archive,ncaa_coaches23,ncaa_house25,sb_archive,sb_bat04,sb_double,sb_pitch,sb_recent,sb_video"
+golf,USGA / R&A Rules of Golf,secondary,1990,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1991,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1992,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1993,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1994,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1995,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1996,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1997,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1998,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,1999,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2000,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2001,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2002,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2003,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2004,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2005,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2006,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2007,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2008,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2009,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2010,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2011,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2012,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2013,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2014,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2015,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2016,partial,1,1,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2017,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2018,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2019,partial,12,12,0,5,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2020,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2021,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2022,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2023,partial,5,5,0,1,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2024,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2025,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+golf,USGA / R&A Rules of Golf,secondary,2026,no_curated_rows,0,0,0,0,0,"golf_2019,golf_2023,golf_ball,golf_history"
+pga-tour,PGA TOUR,secondary,1990,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1991,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1992,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1993,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1994,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1995,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1996,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1997,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1998,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,1999,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2000,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2001,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2002,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2003,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2004,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2005,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2006,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2007,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2008,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2009,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2010,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2011,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2012,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2013,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2014,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2015,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2016,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2017,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2018,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2019,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2020,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2021,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2022,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2023,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2024,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2025,no_curated_rows,0,0,0,0,0,pga_2026_eligibility
+pga-tour,PGA TOUR,secondary,2026,partial,2,0,2,2,0,pga_2026_eligibility
+ifab-soccer,IFAB Laws of the Game,secondary,1990,partial,2,2,0,0,8,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1991,no_curated_rows,0,0,0,0,1,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1992,partial,1,1,0,0,6,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1993,no_curated_rows,0,0,0,0,10,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1994,no_curated_rows,0,0,0,0,6,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1995,no_curated_rows,0,0,0,0,19,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1996,no_curated_rows,0,0,0,0,10,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1997,partial,1,1,0,0,142,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1998,no_curated_rows,0,0,0,0,7,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,1999,no_curated_rows,0,0,0,0,2,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2000,no_curated_rows,0,0,0,0,6,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2001,no_curated_rows,0,0,0,0,4,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2002,no_curated_rows,0,0,0,0,4,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2003,no_curated_rows,0,0,0,0,2,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2004,no_curated_rows,0,0,0,0,11,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2005,no_curated_rows,0,0,0,0,9,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2006,no_curated_rows,0,0,0,0,7,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2007,no_curated_rows,0,0,0,0,4,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2008,no_curated_rows,0,0,0,0,70,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2009,no_curated_rows,0,0,0,0,2,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2010,no_curated_rows,0,0,0,0,3,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2011,no_curated_rows,0,0,0,0,10,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2012,no_curated_rows,0,0,0,0,8,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2013,no_curated_rows,0,0,0,0,3,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2014,no_curated_rows,0,0,0,0,2,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2015,no_curated_rows,0,0,0,0,3,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2016,partial,2,2,0,0,134,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2017,no_curated_rows,0,0,0,0,57,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2018,partial,1,1,0,0,34,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2019,partial,2,2,0,1,60,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2020,partial,1,1,0,0,25,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2021,no_curated_rows,0,0,0,0,24,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2022,partial,1,1,0,0,6,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2023,no_curated_rows,0,0,0,0,15,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2024,partial,1,1,0,0,11,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2025,partial,1,1,0,1,11,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+ifab-soccer,IFAB Laws of the Game,secondary,2026,partial,13,13,0,0,34,"ifab,ifab_2025,ifab_2026,ifab_agm26,ifab_books"
+fifa-mens,FIFA Men's World Cup,secondary,1990,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1991,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1992,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1993,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1994,partial,1,1,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1995,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1996,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1997,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1998,partial,1,1,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,1999,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2000,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2001,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2002,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2003,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2004,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2005,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2006,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2007,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2008,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2009,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2010,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2011,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2012,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2013,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2014,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2015,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2016,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2017,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2018,partial,2,2,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2019,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2020,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2021,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2022,partial,2,2,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2023,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2024,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2025,no_curated_rows,0,0,0,0,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-mens,FIFA Men's World Cup,secondary,2026,partial,2,1,1,2,0,"fifa_2018_var,fifa_2022_offside,fifa_2026_format,fifa_cbp26,fifa_subs"
+fifa-womens,FIFA Women's World Cup,secondary,1990,out_of_scope_in_year,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1991,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1992,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1993,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1994,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1995,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1996,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1997,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1998,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,1999,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2000,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2001,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2002,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2003,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2004,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2005,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2006,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2007,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2008,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2009,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2010,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2011,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2012,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2013,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2014,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2015,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2016,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2017,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2018,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2019,partial,1,1,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2020,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2021,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2022,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2023,partial,1,1,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2024,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2025,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+fifa-womens,FIFA Women's World Cup,secondary,2026,no_curated_rows,0,0,0,0,0,"fifa_2019,fifa_wwc"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1990,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1991,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1992,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1993,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1994,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1995,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1996,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1997,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1998,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,1999,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2000,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2001,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2002,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2003,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2004,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2005,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2006,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2007,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2008,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2009,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2010,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2011,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2012,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2013,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2014,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2015,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2016,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2017,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2018,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2019,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2020,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2021,partial,1,1,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2022,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2023,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2024,partial,1,1,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2025,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-men,UEFA men's EURO and Nations League,secondary,2026,no_curated_rows,0,0,0,0,0,"uefa_euro24_squads,uefa_subs"
+uefa-euro-women,UEFA Women's EURO,secondary,1990,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1991,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1992,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1993,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1994,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1995,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1996,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1997,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1998,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,1999,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2000,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2001,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2002,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2003,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2004,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2005,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2006,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2007,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2008,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2009,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2010,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2011,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2012,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2013,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2014,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2015,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2016,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2017,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2018,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2019,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2020,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2021,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2022,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2023,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2024,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2025,partial,2,2,0,0,0,uefa_women25_offside
+uefa-euro-women,UEFA Women's EURO,secondary,2026,no_curated_rows,0,0,0,0,0,uefa_women25_offside
+mcc-cricket,MCC Laws of Cricket,secondary,1990,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1991,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1992,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1993,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1994,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1995,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1996,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1997,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1998,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1999,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2000,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2001,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2002,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2003,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2004,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2005,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2006,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2007,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2008,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2009,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2010,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2011,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2012,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2013,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2014,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2015,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2016,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2017,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2018,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2019,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2020,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2021,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2022,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2023,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2024,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2025,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2026,partial,2,2,0,0,0,"mcc,mcc_2019,mcc_2026"
+icc-cricket,ICC international playing conditions,secondary,1990,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1991,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1992,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1993,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1994,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1995,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1996,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1997,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1998,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1999,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2000,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2001,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2002,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2003,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2004,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2005,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2006,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2007,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2008,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2009,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2010,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2011,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2012,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2013,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2014,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2015,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2016,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2017,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2018,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2019,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2020,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2021,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2022,partial,6,6,0,2,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2023,partial,1,0,1,1,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2024,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2025,partial,8,8,0,3,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2026,partial,10,10,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+ipl-cricket,Indian Premier League,secondary,1990,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1991,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1992,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1993,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1994,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1995,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1996,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1997,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1998,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1999,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2000,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2001,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2002,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2003,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2004,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2005,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2006,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2007,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2008,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2009,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2010,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2011,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2012,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2013,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2014,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2015,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2016,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2017,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2018,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2019,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2020,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2021,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2022,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2023,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2024,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2025,partial,8,4,4,3,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2026,partial,1,0,1,1,0,"ipl,ipl_2025,ipl_cba25"
+ecb-cricket,ECB domestic cricket,secondary,1990,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1991,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1992,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1993,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1994,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1995,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1996,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1997,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1998,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1999,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2000,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2001,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2002,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2003,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2004,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2005,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2006,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2007,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2008,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2009,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2010,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2011,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2012,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2013,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2014,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2015,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2016,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2017,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2018,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2019,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2020,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2021,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2022,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2023,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2024,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2025,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2026,no_curated_rows,0,0,0,0,0,ecb
+ca-cricket,Cricket Australia domestic cricket,secondary,1990,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1991,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1992,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1993,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1994,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1995,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1996,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1997,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1998,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1999,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2000,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2001,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2002,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2003,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2004,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2005,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2006,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2007,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2008,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2009,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2010,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2011,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2012,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2013,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2014,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2015,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2016,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2017,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2018,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2019,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2020,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2021,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2022,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2023,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2024,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2025,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2026,no_curated_rows,0,0,0,0,0,ca
+itf-tennis,ITF / World Tennis Laws,secondary,1990,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1991,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1992,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1993,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1994,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1995,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1996,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1997,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1998,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,1999,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2000,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2001,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2002,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2003,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2004,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2005,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2006,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2007,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2008,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2009,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2010,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2011,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2012,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2013,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2014,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2015,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2016,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2017,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2018,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2019,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2020,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2021,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2022,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2023,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2024,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2025,no_curated_rows,0,0,0,0,0,"itf,itf_2026"
+itf-tennis,ITF / World Tennis Laws,secondary,2026,partial,1,1,0,0,0,"itf,itf_2026"
+atp-tennis,ATP Tour,secondary,1990,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1991,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1992,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1993,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1994,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1995,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1996,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1997,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1998,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,1999,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2000,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2001,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2002,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2003,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2004,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2005,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2006,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2007,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2008,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2009,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2010,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2011,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2012,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2013,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2014,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2015,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2016,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2017,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2018,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2019,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2020,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2021,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2022,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2023,partial,1,0,1,1,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2024,partial,1,0,1,1,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2025,partial,2,2,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+atp-tennis,ATP Tour,secondary,2026,no_curated_rows,0,0,0,0,0,"atp,atp_baseline,atp_elc,atp_profit,atp_vr"
+wta-tennis,WTA Tour,secondary,1990,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1991,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1992,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1993,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1994,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1995,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1996,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1997,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1998,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,1999,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2000,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2001,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2002,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2003,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2004,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2005,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2006,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2007,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2008,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2009,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2010,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2011,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2012,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2013,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2014,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2015,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2016,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2017,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2018,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2019,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2020,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2021,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2022,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2023,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2024,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2025,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+wta-tennis,WTA Tour,secondary,2026,no_curated_rows,0,0,0,0,0,"tennis_clock,wta"
+grand-slam,Grand Slam tennis,secondary,1990,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1991,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1992,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1993,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1994,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1995,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1996,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1997,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1998,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,1999,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2000,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2001,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2002,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2003,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2004,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2005,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2006,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2007,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2008,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2009,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2010,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2011,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2012,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2013,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2014,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2015,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2016,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2017,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2018,partial,1,1,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2019,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2020,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2021,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2022,partial,1,1,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2023,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2024,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2025,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"
+grand-slam,Grand Slam tennis,secondary,2026,no_curated_rows,0,0,0,0,0,"slam,slam_tiebreak,tennis_clock"

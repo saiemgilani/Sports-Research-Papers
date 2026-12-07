@@ -1,0 +1,18 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+icc-cricket-fa438660587c11,icc-cricket,2022,2022,pace,Test and ODI batter readiness,180,120,-60,seconds
+icc-cricket-fa438660587c11,icc-cricket,2022,2022,pace,T20I batter readiness,90,90,0,seconds
+icc-cricket-4a303f690ac5ec,icc-cricket,2025,2025,penalties,penalty runs,5,5,0,runs
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,between-over limit,,60,,seconds
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,warnings before penalty,,2,,warnings
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,penalty,,5,,runs
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,warning reset interval,,80,,overs
+icc-cricket-c898c3708600a2,icc-cricket,2025,2025,equipment,overs using two balls in a full innings,50,34,-16,overs
+icc-cricket-c898c3708600a2,icc-cricket,2025,2025,equipment,balls used after over 34,2,1,-1,balls
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,combined retained or matched players,,6,,players
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,maximum capped players,,5,,players
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,maximum uncapped players,,2,,players
+ipl-cricket-a762b3573a2da7,ipl-cricket,2025,2025,salary_cap,total team cap,110,146,36,INR crore
+ipl-cricket-a762b3573a2da7,ipl-cricket,2025,2025,salary_cap,auction purse,,120,,INR crore
+ipl-cricket-d62fdef8fd5a6f,ipl-cricket,2025,2025,compensation,per-match fee,0,750000,750000,INR
+ipl-cricket-2bacfb024ba7c7,ipl-cricket,2025,2025,player_availability,ban length,,2,,seasons
+ipl-cricket-8b0795b7ed8ca7,ipl-cricket,2026,2026,salary_cap,total team cap,146,151,5,INR crore

@@ -1,0 +1,186 @@
+competition_id,competition,priority,year,catalog_status,changes,playing_entries,governance_entries,prior_rule_described,companion_rows,source_ids
+mcc-cricket,MCC Laws of Cricket,secondary,1990,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1991,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1992,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1993,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1994,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1995,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1996,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1997,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1998,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,1999,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2000,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2001,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2002,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2003,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2004,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2005,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2006,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2007,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2008,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2009,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2010,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2011,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2012,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2013,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2014,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2015,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2016,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2017,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2018,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2019,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2020,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2021,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2022,partial,1,1,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2023,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2024,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2025,no_curated_rows,0,0,0,0,0,"mcc,mcc_2019,mcc_2026"
+mcc-cricket,MCC Laws of Cricket,secondary,2026,partial,2,2,0,0,0,"mcc,mcc_2019,mcc_2026"
+icc-cricket,ICC international playing conditions,secondary,1990,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1991,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1992,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1993,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1994,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1995,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1996,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1997,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1998,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,1999,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2000,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2001,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2002,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2003,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2004,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2005,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2006,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2007,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2008,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2009,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2010,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2011,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2012,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2013,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2014,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2015,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2016,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2017,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2018,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2019,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2020,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2021,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2022,partial,6,6,0,2,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2023,partial,1,0,1,1,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2024,no_curated_rows,0,0,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2025,partial,8,8,0,3,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+icc-cricket,ICC international playing conditions,secondary,2026,partial,10,10,0,0,0,"icc,icc_2022,icc_2025,icc_2026,icc_pay23"
+ipl-cricket,Indian Premier League,secondary,1990,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1991,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1992,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1993,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1994,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1995,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1996,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1997,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1998,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,1999,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2000,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2001,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2002,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2003,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2004,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2005,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2006,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2007,out_of_scope_in_year,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2008,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2009,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2010,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2011,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2012,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2013,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2014,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2015,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2016,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2017,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2018,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2019,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2020,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2021,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2022,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2023,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2024,no_curated_rows,0,0,0,0,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2025,partial,8,4,4,3,0,"ipl,ipl_2025,ipl_cba25"
+ipl-cricket,Indian Premier League,secondary,2026,partial,1,0,1,1,0,"ipl,ipl_2025,ipl_cba25"
+ecb-cricket,ECB domestic cricket,secondary,1990,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1991,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1992,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1993,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1994,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1995,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1996,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1997,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1998,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,1999,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2000,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2001,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2002,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2003,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2004,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2005,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2006,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2007,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2008,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2009,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2010,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2011,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2012,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2013,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2014,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2015,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2016,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2017,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2018,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2019,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2020,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2021,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2022,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2023,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2024,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2025,no_curated_rows,0,0,0,0,0,ecb
+ecb-cricket,ECB domestic cricket,secondary,2026,no_curated_rows,0,0,0,0,0,ecb
+ca-cricket,Cricket Australia domestic cricket,secondary,1990,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1991,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1992,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1993,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1994,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1995,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1996,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1997,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1998,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,1999,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2000,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2001,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2002,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2003,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2004,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2005,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2006,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2007,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2008,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2009,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2010,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2011,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2012,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2013,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2014,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2015,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2016,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2017,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2018,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2019,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2020,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2021,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2022,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2023,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2024,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2025,no_curated_rows,0,0,0,0,0,ca
+ca-cricket,Cricket Australia domestic cricket,secondary,2026,no_curated_rows,0,0,0,0,0,ca

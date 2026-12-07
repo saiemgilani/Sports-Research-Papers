@@ -1,0 +1,28 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+nhl-8f88df3c09f199,nhl,1996,1996-97,equipment,standard stick length maximum,60,63,3,inches
+nhl-39550795d673a2,nhl,2005,2005-06,rink_dimensions,goal line distance from end boards,13,11,-2,feet
+nhl-8f93d93b4993f5,nhl,2005,2005-06,rink_dimensions,neutral zone length,54,50,-4,feet
+nhl-8f93d93b4993f5,nhl,2005,2005-06,rink_dimensions,blue line distance from end boards,,75,,feet
+nhl-648aa1f435d9ab,nhl,2005,2005-06,overtime,overtime duration,5,5,0,minutes
+nhl-2336d5b02fcfc3,nhl,2012,2012-13,revenue_sharing,new player share,,50,,percent
+nhl-999b1870844f31,nhl,2012,2012-13,free_agency,maximum external contract,,7,,years
+nhl-999b1870844f31,nhl,2012,2012-13,free_agency,maximum qualifying re-signing,,8,,years
+nhl-d9c88f58eaf114,nhl,2015,2015-16,overtime,skaters per side at full strength,4,3,-1,skaters
+nhl-bf10b4d87cb971,nhl,2017,2017-18,replay,unsuccessful offside challenge penalty time,,2,,minutes
+nhl-e3cdf8675b0985,nhl,2024,2024-25,replay,unsuccessful challenge penalty,,2,,minutes
+nhl-faa348ebe2816b,nhl,2024,2024-25,officiating,first-violation warning for attacking center,0,1,1,warning
+pwhl-50475cd1a0ca6c,pwhl,2024,2024,compensation,minimum standard salary,,35000,,USD
+pwhl-50475cd1a0ca6c,pwhl,2024,2024,compensation,minimum team-average salary,,55000,,USD
+pwhl-f8b26915dbf837,pwhl,2024,2024,draft,draft rounds,15,7,-8,rounds
+nhl-0c26f4239130a4,nhl,2025,2025-26,salary_cap,dressed skaters for playoff cap calculation,,18,,players
+nhl-0c26f4239130a4,nhl,2025,2025-26,salary_cap,dressed goalies for playoff cap calculation,,2,,players
+nhl-e488ab92105e3f,nhl,2026,2026-27,free_agency,same-team maximum,8,7,-1,years
+nhl-e488ab92105e3f,nhl,2026,2026-27,free_agency,outside-club maximum,7,6,-1,years
+nhl-f5ad7595f9bf4d,nhl,2026,2026-27,compensation,minimum annual salary,775000,850000,75000,USD
+nhl-e2a9bb9600a5f5,nhl,2026,2026-27,schedule,regular-season games per club,82,84,2,games
+nhl-58d73238cca510,nhl,2026,2026-27,roster,professional games resulting in ineligibility,,80,,games
+nhl-58d73238cca510,nhl,2026,2026-27,roster,recent pro participation lookback,,3,,seasons
+pwhl-095dfe18fb9a0d,pwhl,2026,2026-27,overtime,skaters on power play,4,4,0,skaters
+pwhl-bcaf9d5bd8700f,pwhl,2026,2026-27,roster,full active players,23,24,1,players
+pwhl-132e3c52fcb181,pwhl,2026,2026-27,compensation,2026–27 minimum annual base salary,,42000,,USD
+pwhl-05749866537915,pwhl,2026,2026-27,roster,one-game agreement length,,1,,game

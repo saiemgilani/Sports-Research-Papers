@@ -1,0 +1,63 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+nfl-32ec94058b67bb,nfl,1990,1990,schedule,playoff field,10,12,2,teams
+nfl-8ed797e79ea23a,nfl,1994,1994,kickoffs,kicking-team kickoff yard line,35,30,-5,yard line
+nfl-bb7575cbab53c4,nfl,2010,2010,overtime,opening-drive field goal wins immediately,1,0,-1,boolean
+nfl-c05a8e823da553,nfl,2011,2011,kickoffs,kicking-team kickoff yard line,30,35,5,yard line
+nfl-7c6f876e02ad9a,nfl,2011,2011,draft,ordinary drafted rookie term,,4,,years
+nfl-7c6f876e02ad9a,nfl,2011,2011,draft,first-round option year,,5,,contract year
+nfl-f28b62e84623e3,nfl,2011,2011,practice,regular-season padded practice limit,,14,,practices
+nfl-f28b62e84623e3,nfl,2011,2011,practice,first 11 weeks padded practices,,11,,practices
+nfl-f28b62e84623e3,nfl,2011,2011,practice,final six weeks padded practices,,3,,practices
+nfl-3a2cb91239d49b,nfl,2017,2017,overtime,regular-season overtime period,15,10,-5,minutes
+ncaa-football-a31bb6e73f35cc,ncaa-football,2018,2018,eligibility,ordinary games playable without using a season,0,4,4,games
+nfl-61d8350c80f9f4,nfl,2019,2019,replay,trial duration,,1,,season
+nfl-f710f3d6a1ec55,nfl,2020,2020,schedule,playoff field,12,14,2,teams
+nfl-f710f3d6a1ec55,nfl,2020,2020,schedule,first-round byes per conference,2,1,-1,byes
+nfl-58562e4ab548dd,nfl,2020,2020,roster,base game-day maximum,46,47,1,players
+nfl-58562e4ab548dd,nfl,2020,2020,roster,conditional game-day maximum,46,48,2,players
+nfl-58562e4ab548dd,nfl,2020,2020,roster,offensive linemen needed for active player 48,,8,,players
+nfl-1f398316f44afc,nfl,2020,2020,roster,active roster with maximum elevations,53,55,2,players
+nfl-1f398316f44afc,nfl,2020,2020,roster,maximum per-game standard elevations,,2,,players
+nfl-5d51be636a19f4,nfl,2020,2020,compensation,zero-credited-season minimum salary,495000,610000,115000,USD
+nfl-f61083f0d8bd53,nfl,2020,2020,draft,performance tiers,,4,,tiers
+nfl-f0f1afb4854366,nfl,2021,2021,schedule,regular-season games per team,16,17,1,games
+nfl-f373e202c99a49,nfl,2021,2021,practice,maximum padded training-camp practices,28,16,-12,practices
+nfl-f373e202c99a49,nfl,2021,2021,practice,maximum consecutive padded practices,,3,,practices
+nfl-d052a26056e84f,nfl,2021,2021,revenue_sharing,base player share of defined revenue,47,48,1,percent
+nfl-c0831eeee10a56,nfl,2022,2022,roster,practice-squad limit,14,16,2,players
+nfl-be529c2851ec8e,nfl,2022,2022,roster,elevations per player per season,2,3,1,elevations
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,minimum IR games missed,3,4,1,games
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,team return designations,,8,,designations
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,return designations per player,,2,,designations
+ncaa-football-9a8d606dea1a7f,ncaa-football,2023,2023,clocks,late-half exemption window,,120,,seconds
+ncaa-football-ec88893662fbfd,ncaa-football,2023,2023,timeouts,maximum charged timeouts per team in a dead-ball period,,1,,timeout
+ncaa-football-3230b984cd4dfe,ncaa-football,2023,2023,coaching,maximum service in revised role,,3,,years
+ncaa-football-f46179860ff6a5,ncaa-football,2024,2024,clocks,stoppage threshold,,120,,seconds
+ncaa-football-0004f74fb1e607,ncaa-football,2024,2024,coaching,radio-equipped players on field per team,0,1,1,players
+ncaa-football-0004f74fb1e607,ncaa-football,2024,2024,coaching,play-clock cutoff,,15,,seconds
+ncaa-football-4eafb3ffc73016,ncaa-football,2024,2024,coaching,FBS off-campus recruiter limit,11,11,0,staff
+ncaa-football-4eafb3ffc73016,ncaa-football,2024,2024,coaching,FCS off-campus recruiter limit,13,13,0,staff
+ncaa-football-aa5f88b84666f1,ncaa-football,2024,2024,recruiting,July dead period duration,,31,,days
+ncaa-football-270545a566b5d3,ncaa-football,2024,2024,recruiting,December contact period,,14,,days
+ncaa-football-270545a566b5d3,ncaa-football,2024,2024,recruiting,December quiet period,,3,,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,total transfer window,45,30,-15,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,winter window,,20,,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,spring window,,10,,days
+nfl-10b2b61e718b74,nfl,2024,2024,ownership,maximum private-equity stake,0,10,10,percent
+ncaa-football-091e14b21ee462,ncaa-football,2025,2025,timeouts,timeouts in each of first two overtimes,1,1,0,timeouts
+ncaa-football-091e14b21ee462,ncaa-football,2025,2025,timeouts,timeouts available from third overtime onward,,1,,timeouts
+ncaa-football-1539a969d41304,ncaa-football,2025,2025,transfers,total ordinary notification days,30,15,-15,days
+ncaa-football-1539a969d41304,ncaa-football,2025,2025,transfers,ordinary notification windows,2,1,-1,windows
+ncaa-football-2f85c1a5d6b289,ncaa-football,2025,2025,roster,previous FBS scholarship ceiling,85,,,scholarships
+ncaa-football-2f85c1a5d6b289,ncaa-football,2025,2025,roster,new football roster limit,,105,,players
+ncaa-football-3fbc3f14a55e90,ncaa-football,2025,2025,revenue_sharing,initial institution-wide benefits cap,,20500000,,USD
+ncaa-football-3fbc3f14a55e90,ncaa-football,2025,2025,revenue_sharing,share of the defined average revenue base,,22,,percent
+ncaa-football-ad0c4abe61aa05,ncaa-football,2025,2025,labor_governance,CAPS reporting deadline,,5,,business days
+nfl-489771951e93fe,nfl,2025,2025,kickoffs,direct end-zone kickoff touchback spot,30,35,5,yard line
+nfl-0b48e170527eda,nfl,2025,2025,overtime,regular-season overtime length,10,10,0,minutes
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves missed after first second-half offense,1,0,-1,halves
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves after second season offense,,1,,half
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves after third season offense,,2,,halves
+ncaa-football-96f08b59db0de8,ncaa-football,2026,2026,penalties,offensive pass interference distance,15,10,-5,yards
+ncaa-football-b2c5ab6dc37a1c,ncaa-football,2026,2026,transfers,ordinary notification window,15,10,-5,days
+nfl-12a0eedcd8202b,nfl,2026,2026,kickoffs,quarters eligible if trailing,4,4,0,quarters

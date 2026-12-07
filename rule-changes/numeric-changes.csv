@@ -1,0 +1,254 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+nfl-32ec94058b67bb,nfl,1990,1990,schedule,playoff field,10,12,2,teams
+ncaa-mbb-a4acd29c321320,ncaa-mbb,1993,1993-94,clocks,full shot clock,45,35,-10,seconds
+ncaa-mbb-d4c326af81c740,ncaa-mbb,1993,1993-94,clocks,late-period clock-stop window,,60,,seconds
+nfl-8ed797e79ea23a,nfl,1994,1994,kickoffs,kicking-team kickoff yard line,35,30,-5,yard line
+nba-20a34ebb31bc4e,nba,1994,1994-95,court_dimensions,three-point distance above the break,285,264,-21,inches
+nba-20a34ebb31bc4e,nba,1994,1994-95,court_dimensions,corner distance,264,264,0,inches
+nhl-8f88df3c09f199,nhl,1996,1996-97,equipment,standard stick length maximum,60,63,3,inches
+nba-45dbc30033a936,nba,1997,1997-98,court_dimensions,three-point distance above the break,264,285,21,inches
+nba-45dbc30033a936,nba,1997,1997-98,court_dimensions,corner distance,264,264,0,inches
+ncaa-mbb-daf7bc1c0800b3,ncaa-mbb,1999,1999-00,timeouts,short timeout length,20,30,10,seconds
+ncaa-wbb-61075851f80a2c,ncaa-wbb,1999,1999-00,timeouts,short timeout length,20,30,10,seconds
+ncaa-mbb-185622ed23b1b3,ncaa-mbb,2000,2000-01,free_throws,maximum occupied lane spaces,8,6,-2,spaces
+nba-8ec8d9fa4ca7ea,nba,2001,2001-02,clocks,backcourt count,10,8,-2,seconds
+ncaa-mbb-8e8332c0ce3ea1,ncaa-mbb,2005,2005-06,substitutions,disqualified player replacement time,30,20,-10,seconds
+nhl-39550795d673a2,nhl,2005,2005-06,rink_dimensions,goal line distance from end boards,13,11,-2,feet
+nhl-8f93d93b4993f5,nhl,2005,2005-06,rink_dimensions,neutral zone length,54,50,-4,feet
+nhl-8f93d93b4993f5,nhl,2005,2005-06,rink_dimensions,blue line distance from end boards,,75,,feet
+nhl-648aa1f435d9ab,nhl,2005,2005-06,overtime,overtime duration,5,5,0,minutes
+nba-af330aa3384b61,nba,2006,2006,draft,minimum age in draft calendar year,,19,,years
+nba-af330aa3384b61,nba,2006,2006,draft,minimum separation for non-international players,0,1,1,NBA seasons
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,regulation periods,2,4,2,periods
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,length of each regulation period,20,10,-10,minutes
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,regulation game length,40,40,0,minutes
+wnba-25be193227dd98,wnba,2006,2006,clocks,full shot clock,30,24,-6,seconds
+wnba-86fbfc043cbd01,wnba,2007,2007,clocks,backcourt count,10,8,-2,seconds
+ncaa-mbb-11a314adb318c1,ncaa-mbb,2008,2008-09,court_dimensions,three-point distance,237,249,12,inches
+nfl-bb7575cbab53c4,nfl,2010,2010,overtime,opening-drive field goal wins immediately,1,0,-1,boolean
+nfl-c05a8e823da553,nfl,2011,2011,kickoffs,kicking-team kickoff yard line,30,35,5,yard line
+nfl-7c6f876e02ad9a,nfl,2011,2011,draft,ordinary drafted rookie term,,4,,years
+nfl-7c6f876e02ad9a,nfl,2011,2011,draft,first-round option year,,5,,contract year
+nfl-f28b62e84623e3,nfl,2011,2011,practice,regular-season padded practice limit,,14,,practices
+nfl-f28b62e84623e3,nfl,2011,2011,practice,first 11 weeks padded practices,,11,,practices
+nfl-f28b62e84623e3,nfl,2011,2011,practice,final six weeks padded practices,,3,,practices
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,prior guarantee and revised target,57,50,-7,percent
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,revised lower bound,,49,,percent
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,revised upper bound,,51,,percent
+nhl-2336d5b02fcfc3,nhl,2012,2012-13,revenue_sharing,new player share,,50,,percent
+nhl-999b1870844f31,nhl,2012,2012-13,free_agency,maximum external contract,,7,,years
+nhl-999b1870844f31,nhl,2012,2012-13,free_agency,maximum qualifying re-signing,,8,,years
+ncaa-mbb-b441a1d673ab14,ncaa-mbb,2015,2015-16,clocks,full shot clock,35,30,-5,seconds
+ncaa-mbb-2a5e8eab59303f,ncaa-mbb,2015,2015-16,court_dimensions,restricted-area radius,3,4,1,feet
+ncaa-mbb-12a52910a71768,ncaa-mbb,2015,2015-16,substitutions,disqualified player replacement time,20,15,-5,seconds
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,regulation periods,2,4,2,periods
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,length of each regulation period,20,10,-10,minutes
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,regulation game length,40,40,0,minutes
+ncaa-wbb-2f7b8572e888f1,ncaa-wbb,2015,2015-16,free_throws,team fouls for two-shot bonus,10,5,-5,fouls
+nhl-d9c88f58eaf114,nhl,2015,2015-16,overtime,skaters per side at full strength,4,3,-1,skaters
+nfl-3a2cb91239d49b,nfl,2017,2017,overtime,regular-season overtime period,15,10,-5,minutes
+ncaa-mbb-07d619c54a8fb5,ncaa-mbb,2017,2017-18,coaching,coaching-box length,28,38,10,feet
+nba-a646592ebb849e,nba,2017,2017-18,roster,two-way slots per team,0,2,2,players
+nhl-bf10b4d87cb971,nhl,2017,2017-18,replay,unsuccessful offside challenge penalty time,,2,,minutes
+ncaa-football-a31bb6e73f35cc,ncaa-football,2018,2018,eligibility,ordinary games playable without using a season,0,4,4,games
+nba-b9c79685142913,nba,2018,2018-19,clocks,offensive rebound reset,24,14,-10,seconds
+wnba-2917dbb67bd528,wnba,2018,2018,trades,minimum first-round picks retained across two draft years,1,0,-1,picks
+wnba-4ff3abded08962,wnba,2018,2018,coaching,cutoff interval,,2,,weeks
+nfl-61d8350c80f9f4,nfl,2019,2019,replay,trial duration,,1,,season
+golf-2f46e0b216beaf,golf,2019,2019,pace,search limit,5,3,-2,minutes
+golf-e11eba655af14c,golf,2019,2019,scoring,added penalty strokes,1,0,-1,strokes
+nfl-f710f3d6a1ec55,nfl,2020,2020,schedule,playoff field,12,14,2,teams
+nfl-f710f3d6a1ec55,nfl,2020,2020,schedule,first-round byes per conference,2,1,-1,byes
+nfl-58562e4ab548dd,nfl,2020,2020,roster,base game-day maximum,46,47,1,players
+nfl-58562e4ab548dd,nfl,2020,2020,roster,conditional game-day maximum,46,48,2,players
+nfl-58562e4ab548dd,nfl,2020,2020,roster,offensive linemen needed for active player 48,,8,,players
+nfl-1f398316f44afc,nfl,2020,2020,roster,active roster with maximum elevations,53,55,2,players
+nfl-1f398316f44afc,nfl,2020,2020,roster,maximum per-game standard elevations,,2,,players
+nfl-5d51be636a19f4,nfl,2020,2020,compensation,zero-credited-season minimum salary,495000,610000,115000,USD
+nfl-f61083f0d8bd53,nfl,2020,2020,draft,performance tiers,,4,,tiers
+wnba-50c8c698ba44cd,wnba,2020,2020,revenue_sharing,player share if conditions met,,50,,percent
+wnba-0a912ba8d743a0,wnba,2020,2020,compensation,annual child-care stipend,,5000,,USD
+wnba-aca828d2620759,wnba,2020,2020,compensation,top max base salary,,215000,,USD
+mlb-14fc41f3036a20,mlb,2020,2020,roster,ordinary active roster,25,26,1,players
+nfl-f0f1afb4854366,nfl,2021,2021,schedule,regular-season games per team,16,17,1,games
+nfl-f373e202c99a49,nfl,2021,2021,practice,maximum padded training-camp practices,28,16,-12,practices
+nfl-f373e202c99a49,nfl,2021,2021,practice,maximum consecutive padded practices,,3,,practices
+nfl-d052a26056e84f,nfl,2021,2021,revenue_sharing,base player share of defined revenue,47,48,1,percent
+mlb-1819d91ffe7b4d,mlb,2021,2021,roster,September roster maximum under ordinary rules,40,28,-12,players
+mlb-1819d91ffe7b4d,mlb,2021,2021,roster,pre-September ordinary roster,,26,,players
+nfl-c0831eeee10a56,nfl,2022,2022,roster,practice-squad limit,14,16,2,players
+nfl-be529c2851ec8e,nfl,2022,2022,roster,elevations per player per season,2,3,1,elevations
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,minimum IR games missed,3,4,1,games
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,team return designations,,8,,designations
+nfl-a58bc46739fd92,nfl,2022,2022,player_availability,return designations per player,,2,,designations
+nba-9788aa64909760,nba,2022,2022-23,penalties,added free throws,,1,,free throw
+nba-9788aa64909760,nba,2022,2022-23,penalties,late-game exception window,,120,,seconds
+mlb-71d0b396cee4ee,mlb,2022,2022,compensation,major-league minimum annual salary,570500,700000,129500,USD
+mlb-e324a238b7b422,mlb,2022,2022,compensation,annual pre-arbitration pool,0,50000000,50000000,USD
+mlb-683b4ec4464a15,mlb,2022,2022,salary_cap,base CBT threshold,210000000,230000000,20000000,USD
+mlb-5570a30be80bb7,mlb,2022,2022,salary_cap,new top surcharge trigger,,60000000,,USD
+mlb-5570a30be80bb7,mlb,2022,2022,salary_cap,rate of new top surcharge,,60,,percent
+mlb-73e32b47eb1d5c,mlb,2022,2022,draft,late-round signing amount excluded from pool,125000,150000,25000,USD
+mlb-d73d23d1608270,mlb,2022,2022,draft,covered prospect ranking cutoff,,300,,prospects
+mlb-d73d23d1608270,mlb,2022,2022,draft,minimum share of assigned pick value,,75,,percent
+mlb-3277987e180730,mlb,2022,2022,draft,restored bonus exemption,,225000,,USD
+mlb-b83598d92a6ca5,mlb,2022,2022,schedule,postseason participants,10,12,2,teams
+mlb-b83598d92a6ca5,mlb,2022,2022,schedule,wild-card maximum games,1,3,2,games
+mlb-b83598d92a6ca5,mlb,2022,2022,schedule,first-round byes per league,,2,,byes
+icc-cricket-fa438660587c11,icc-cricket,2022,2022,pace,Test and ODI batter readiness,180,120,-60,seconds
+icc-cricket-fa438660587c11,icc-cricket,2022,2022,pace,T20I batter readiness,90,90,0,seconds
+ncaa-football-9a8d606dea1a7f,ncaa-football,2023,2023,clocks,late-half exemption window,,120,,seconds
+ncaa-football-ec88893662fbfd,ncaa-football,2023,2023,timeouts,maximum charged timeouts per team in a dead-ball period,,1,,timeout
+ncaa-football-3230b984cd4dfe,ncaa-football,2023,2023,coaching,maximum service in revised role,,3,,years
+ncaa-mbb-90ff46470c2ce7,ncaa-mbb,2023,2023-24,coaching,total countable coaches,4,6,2,coaches
+ncaa-mbb-90ff46470c2ce7,ncaa-mbb,2023,2023-24,coaching,new on-campus-only positions,,2,,coaches
+ncaa-wbb-7590a564bc7b3c,ncaa-wbb,2023,2023-24,coaching,total countable coaches,4,6,2,coaches
+ncaa-wbb-7590a564bc7b3c,ncaa-wbb,2023,2023-24,coaching,new on-campus-only positions,,2,,coaches
+nba-3bf7f29ca74182,nba,2023,2023-24,officiating,free throws for flop,,1,,free throw
+nba-b058ed69db530f,nba,2023,2023-24,replay,maximum challenges per team,1,2,1,challenges
+nba-d4510fd399e4e9,nba,2023,2023-24,roster,two-way slots per team,2,3,1,players
+nba-9f7cefefa3c5fa,nba,2023,2023-24,salary_cap,2023–24 second-apron amount above tax threshold,,17500000,,USD
+nba-488bf116bafd7e,nba,2023,2023-24,awards,general award eligibility threshold,,65,,games
+nba-488bf116bafd7e,nba,2023,2023-24,awards,qualifying minutes in ordinary case,,20,,minutes
+nba-488bf116bafd7e,nba,2023,2023-24,awards,qualified short games allowed,,2,,games
+nba-488bf116bafd7e,nba,2023,2023-24,awards,minimum minutes in short game,,15,,minutes
+wnba-9cb2570807613c,wnba,2023,2023,replay,maximum coach challenges,0,1,1,challenges
+wnba-9e9d4b73df60cb,wnba,2023,2023,replay,previous referee-initiated late-game window,120,0,-120,seconds
+wnba-b1ab0b0deb4d81,wnba,2023,2023,penalties,added free throws,,1,,free throw
+wnba-b1ab0b0deb4d81,wnba,2023,2023,penalties,late-game exception window,,120,,seconds
+mlb-53fb45f791118c,mlb,2023,2023,clocks,bases-empty clock,,15,,seconds
+mlb-53fb45f791118c,mlb,2023,2023,clocks,runners-on clock,,20,,seconds
+mlb-09e5c6c49bd16b,mlb,2023,2023,pace,ordinary free disengagements,,2,,disengagements
+mlb-ea0388025a1f2d,mlb,2023,2023,defensive_alignment,infielders on each side of second base,,2,,players
+mlb-ea0388025a1f2d,mlb,2023,2023,defensive_alignment,infielders inside boundary,,4,,players
+mlb-20aef3d1cb1e4e,mlb,2023,2023,equipment,base side length,15,18,3,inches
+mlb-12308b9e5619e2,mlb,2023,2023,draft,lottery-determined selections,0,6,6,picks
+mlb-12308b9e5619e2,mlb,2023,2023,draft,potential pool,,18,,clubs
+mlb-12308b9e5619e2,mlb,2023,2023,draft,first-pick odds for each of the worst three clubs,,16.5,,percent
+mlb-be946b6521ab51,mlb,2023,2023,draft,consecutive lottery drafts for recipients,,2,,drafts
+mlb-be946b6521ab51,mlb,2023,2023,draft,consecutive lottery drafts for other clubs,,1,,drafts
+mlb-be946b6521ab51,mlb,2023,2023,draft,best draft slot for ineligible clubs,,10,,pick number
+atp-tennis-718cab65d5f040,atp-tennis,2023,2023,revenue_sharing,player share of qualifying profits,,50,,percent
+ncaa-football-f46179860ff6a5,ncaa-football,2024,2024,clocks,stoppage threshold,,120,,seconds
+ncaa-football-0004f74fb1e607,ncaa-football,2024,2024,coaching,radio-equipped players on field per team,0,1,1,players
+ncaa-football-0004f74fb1e607,ncaa-football,2024,2024,coaching,play-clock cutoff,,15,,seconds
+ncaa-football-4eafb3ffc73016,ncaa-football,2024,2024,coaching,FBS off-campus recruiter limit,11,11,0,staff
+ncaa-football-4eafb3ffc73016,ncaa-football,2024,2024,coaching,FCS off-campus recruiter limit,13,13,0,staff
+ncaa-football-aa5f88b84666f1,ncaa-football,2024,2024,recruiting,July dead period duration,,31,,days
+ncaa-football-270545a566b5d3,ncaa-football,2024,2024,recruiting,December contact period,,14,,days
+ncaa-football-270545a566b5d3,ncaa-football,2024,2024,recruiting,December quiet period,,3,,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,total transfer window,45,30,-15,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,winter window,,20,,days
+ncaa-football-f1457470e24a43,ncaa-football,2024,2024,transfers,spring window,,10,,days
+nfl-10b2b61e718b74,nfl,2024,2024,ownership,maximum private-equity stake,0,10,10,percent
+ncaa-mbb-6226bdc7beb31e,ncaa-mbb,2024,2024,recruiting,previous standard visit ceiling,28,,,visits per rolling two years
+ncaa-mbb-6226bdc7beb31e,ncaa-mbb,2024,2024,recruiting,prior blanket waiver limit,35,,,visits per rolling two years
+ncaa-mbb-2e06c2e7799b05,ncaa-mbb,2024,2024,competition_administration,maximum tours for an athlete at the same school,1,,,tours
+ncaa-mbb-2e06c2e7799b05,ncaa-mbb,2024,2024,competition_administration,school tour interval,4,4,0,years
+ncaa-mbb-4841121f089ee0,ncaa-mbb,2024,2024,transfers,notification window,45,30,-15,days
+ncaa-wbb-6651cf643feb44,ncaa-wbb,2024,2024,recruiting,previous standard visit ceiling,24,,,visits per rolling two years
+ncaa-wbb-6651cf643feb44,ncaa-wbb,2024,2024,recruiting,prior blanket waiver limit,30,,,visits per rolling two years
+ncaa-wbb-0912eacf063226,ncaa-wbb,2024,2024,competition_administration,maximum tours for an athlete at the same school,1,,,tours
+ncaa-wbb-0912eacf063226,ncaa-wbb,2024,2024,competition_administration,school tour interval,4,4,0,years
+ncaa-wbb-5cd51669172258,ncaa-wbb,2024,2024,competition_administration,maximum games against another Division I program,,1,,game
+ncaa-wbb-c4660657038302,ncaa-wbb,2024,2024,transfers,notification window,45,30,-15,days
+wnba-ef54474546ed78,wnba,2024,2024,replay,maximum challenges per team,1,2,1,challenges
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,ordinary full team regulation timeouts,4,5,1,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,20-second regulation timeouts,2,0,-2,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,regulation reset timeouts,0,1,1,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,ordinary overtime timeouts,,2,,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,overtime reset timeouts,,1,,timeouts
+nhl-e3cdf8675b0985,nhl,2024,2024-25,replay,unsuccessful challenge penalty,,2,,minutes
+nhl-faa348ebe2816b,nhl,2024,2024-25,officiating,first-violation warning for attacking center,0,1,1,warning
+pwhl-50475cd1a0ca6c,pwhl,2024,2024,compensation,minimum standard salary,,35000,,USD
+pwhl-50475cd1a0ca6c,pwhl,2024,2024,compensation,minimum team-average salary,,55000,,USD
+pwhl-f8b26915dbf837,pwhl,2024,2024,draft,draft rounds,15,7,-8,rounds
+mlb-7bd7ed625dce96,mlb,2024,2024,clocks,runners-on pitch limit,20,18,-2,seconds
+mlb-7bd7ed625dce96,mlb,2024,2024,clocks,bases-empty pitch limit,15,15,0,seconds
+mlb-92a10bd2fa1181,mlb,2024,2024,pace,mound visit allotment,5,4,-1,visits
+ncaa-baseball-0b2bdb2ea79cdd,ncaa-baseball,2024,2024,recruiting,previous standard visit ceiling,25,,,visits per year
+ncaa-baseball-0b2bdb2ea79cdd,ncaa-baseball,2024,2024,recruiting,prior annual waiver limit,40,,,visits per year
+ncaa-baseball-0033e02a8a0879,ncaa-baseball,2024,2024,coaching,countable coaches,3,4,1,coaches
+ncaa-softball-40a1bce1bb4fa8,ncaa-softball,2024,2024,coaching,countable coaches,3,4,1,coaches
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,top-100 guarantee,,300000,,USD
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,rank 101–175 guarantee,,150000,,USD
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,rank 176–250 guarantee,,75000,,USD
+ncaa-football-091e14b21ee462,ncaa-football,2025,2025,timeouts,timeouts in each of first two overtimes,1,1,0,timeouts
+ncaa-football-091e14b21ee462,ncaa-football,2025,2025,timeouts,timeouts available from third overtime onward,,1,,timeouts
+ncaa-football-1539a969d41304,ncaa-football,2025,2025,transfers,total ordinary notification days,30,15,-15,days
+ncaa-football-1539a969d41304,ncaa-football,2025,2025,transfers,ordinary notification windows,2,1,-1,windows
+ncaa-football-2f85c1a5d6b289,ncaa-football,2025,2025,roster,previous FBS scholarship ceiling,85,,,scholarships
+ncaa-football-2f85c1a5d6b289,ncaa-football,2025,2025,roster,new football roster limit,,105,,players
+ncaa-football-3fbc3f14a55e90,ncaa-football,2025,2025,revenue_sharing,initial institution-wide benefits cap,,20500000,,USD
+ncaa-football-3fbc3f14a55e90,ncaa-football,2025,2025,revenue_sharing,share of the defined average revenue base,,22,,percent
+ncaa-football-ad0c4abe61aa05,ncaa-football,2025,2025,labor_governance,CAPS reporting deadline,,5,,business days
+nfl-489771951e93fe,nfl,2025,2025,kickoffs,direct end-zone kickoff touchback spot,30,35,5,yard line
+nfl-0b48e170527eda,nfl,2025,2025,overtime,regular-season overtime length,10,10,0,minutes
+ncaa-mbb-0cc1f412da5441,ncaa-mbb,2025,2025-26,roster,previous scholarship ceiling,13,,,scholarships
+ncaa-mbb-0cc1f412da5441,ncaa-mbb,2025,2025-26,roster,new roster limit,,15,,players
+ncaa-wbb-5ecfdc54bcd49a,ncaa-wbb,2025,2025-26,roster,previous scholarship ceiling,15,,,scholarships
+ncaa-wbb-5ecfdc54bcd49a,ncaa-wbb,2025,2025-26,roster,new roster limit,,15,,players
+wnba-1582a02bb87d26,wnba,2025,2025,playoff_format,maximum finals games,5,7,2,games
+wnba-1582a02bb87d26,wnba,2025,2025,playoff_format,wins needed,3,4,1,wins
+wnba-efef78509f4196,wnba,2025,2025,playoff_format,games hosted by lower seed in a two-game sweep,0,1,1,games
+nhl-0c26f4239130a4,nhl,2025,2025-26,salary_cap,dressed skaters for playoff cap calculation,,18,,players
+nhl-0c26f4239130a4,nhl,2025,2025-26,salary_cap,dressed goalies for playoff cap calculation,,2,,players
+ncaa-baseball-4e3abbb4e8d651,ncaa-baseball,2025,2025,clocks,batter-ready deadline time remaining,10,8,-2,seconds
+ncaa-baseball-4e3abbb4e8d651,ncaa-baseball,2025,2025,clocks,total action clock,20,20,0,seconds
+ncaa-baseball-c7261c71fb91ce,ncaa-baseball,2025,2025,clocks,starter window,,120,,seconds
+ncaa-baseball-c7261c71fb91ce,ncaa-baseball,2025,2025,clocks,reliever window,,150,,seconds
+ifab-soccer-0616d57d985bb6,ifab-soccer,2025,2025-26,clocks,keeper possession time,6,8,2,seconds
+ifab-soccer-0616d57d985bb6,ifab-soccer,2025,2025-26,clocks,visible referee countdown,,5,,seconds
+icc-cricket-4a303f690ac5ec,icc-cricket,2025,2025,penalties,penalty runs,5,5,0,runs
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,between-over limit,,60,,seconds
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,warnings before penalty,,2,,warnings
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,penalty,,5,,runs
+icc-cricket-5e64404a3b0af6,icc-cricket,2025,2025,pace,warning reset interval,,80,,overs
+icc-cricket-c898c3708600a2,icc-cricket,2025,2025,equipment,overs using two balls in a full innings,50,34,-16,overs
+icc-cricket-c898c3708600a2,icc-cricket,2025,2025,equipment,balls used after over 34,2,1,-1,balls
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,combined retained or matched players,,6,,players
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,maximum capped players,,5,,players
+ipl-cricket-9b98b477b4b8af,ipl-cricket,2025,2025,roster,maximum uncapped players,,2,,players
+ipl-cricket-a762b3573a2da7,ipl-cricket,2025,2025,salary_cap,total team cap,110,146,36,INR crore
+ipl-cricket-a762b3573a2da7,ipl-cricket,2025,2025,salary_cap,auction purse,,120,,INR crore
+ipl-cricket-d62fdef8fd5a6f,ipl-cricket,2025,2025,compensation,per-match fee,0,750000,750000,INR
+ipl-cricket-2bacfb024ba7c7,ipl-cricket,2025,2025,player_availability,ban length,,2,,seasons
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves missed after first second-half offense,1,0,-1,halves
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves after second season offense,,1,,half
+ncaa-football-9d4b843344f62d,ncaa-football,2026,2026,penalties,next-game halves after third season offense,,2,,halves
+ncaa-football-96f08b59db0de8,ncaa-football,2026,2026,penalties,offensive pass interference distance,15,10,-5,yards
+ncaa-football-b2c5ab6dc37a1c,ncaa-football,2026,2026,transfers,ordinary notification window,15,10,-5,days
+nfl-12a0eedcd8202b,nfl,2026,2026,kickoffs,quarters eligible if trailing,4,4,0,quarters
+wnba-866d49cdecba30,wnba,2026,2026,salary_cap,team salary cap (prior rounded),1500000,7000000,5500000,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,maximum individual salary,,1400000,,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,lower service-tier minimum,,270000,,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,upper service-tier minimum,,300000,,USD
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,standard roster minimum,11,12,1,players
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,developmental slots,0,2,2,players
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,time to restore minimum,,72,,hours
+wnba-e795d1f4e1d107,wnba,2026,2026,free_agency,service threshold for ordinary RFA offer,,4,,years
+nhl-e488ab92105e3f,nhl,2026,2026-27,free_agency,same-team maximum,8,7,-1,years
+nhl-e488ab92105e3f,nhl,2026,2026-27,free_agency,outside-club maximum,7,6,-1,years
+nhl-f5ad7595f9bf4d,nhl,2026,2026-27,compensation,minimum annual salary,775000,850000,75000,USD
+nhl-e2a9bb9600a5f5,nhl,2026,2026-27,schedule,regular-season games per club,82,84,2,games
+nhl-58d73238cca510,nhl,2026,2026-27,roster,professional games resulting in ineligibility,,80,,games
+nhl-58d73238cca510,nhl,2026,2026-27,roster,recent pro participation lookback,,3,,seasons
+pwhl-095dfe18fb9a0d,pwhl,2026,2026-27,overtime,skaters on power play,4,4,0,skaters
+pwhl-bcaf9d5bd8700f,pwhl,2026,2026-27,roster,full active players,23,24,1,players
+pwhl-132e3c52fcb181,pwhl,2026,2026-27,compensation,2026–27 minimum annual base salary,,42000,,USD
+pwhl-05749866537915,pwhl,2026,2026-27,roster,one-game agreement length,,1,,game
+mlb-032cf1dc80e95a,mlb,2026,2026,officiating,initial team ABS challenges,0,2,2,challenges
+ncaa-baseball-b15094b96b5346,ncaa-baseball,2026,2026,roster,previous scholarship ceiling,11.7,,,scholarship equivalents
+ncaa-baseball-b15094b96b5346,ncaa-baseball,2026,2026,roster,new roster limit,,34,,players
+ncaa-softball-ade8d579708d5b,ncaa-softball,2026,2026,roster,previous scholarship ceiling,12,,,scholarship equivalents
+ncaa-softball-ade8d579708d5b,ncaa-softball,2026,2026,roster,new roster limit,,25,,players
+pga-tour-50b6206c7e5dbd,pga-tour,2026,2026,eligibility,full-status ranking cutoff,125,100,-25,rank
+pga-tour-2ea47f9a450cf3,pga-tour,2026,2026,eligibility,Korn Ferry Tour cards,30,20,-10,cards
+ifab-soccer-b3d52dcdd78fe5,ifab-soccer,2026,2026-27,substitutions,exit time limit,,10,,seconds
+ifab-soccer-b3d52dcdd78fe5,ifab-soccer,2026,2026-27,substitutions,minimum delayed entry wait,,60,,seconds
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,final tournament teams,32,48,16,teams
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,groups,8,12,4,groups
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,first knockout round teams,16,32,16,teams
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,third-place teams advancing,0,8,8,teams
+fifa-mens-c821b5aece5438,fifa-mens,2026,2026,revenue_sharing,Club Benefits Programme fund,209000000,355000000,146000000,USD
+ipl-cricket-8b0795b7ed8ca7,ipl-cricket,2026,2026,salary_cap,total team cap,146,151,5,INR crore

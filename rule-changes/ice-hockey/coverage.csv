@@ -1,0 +1,260 @@
+competition_id,competition,priority,year,catalog_status,changes,playing_entries,governance_entries,prior_rule_described,companion_rows,source_ids
+nhl,NHL,primary,1990,partial,4,3,1,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1991,partial,6,6,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1992,partial,7,7,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1993,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1994,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1995,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1996,partial,3,3,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1997,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1998,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,1999,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2000,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2001,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2002,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2003,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2004,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2005,partial,10,9,1,5,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2006,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2007,partial,4,4,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2008,partial,3,3,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2009,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2010,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2011,partial,2,2,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2012,partial,4,2,2,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2013,partial,7,7,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2014,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2015,partial,4,4,0,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2016,partial,1,1,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2017,partial,3,3,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2018,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2019,partial,6,6,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2020,partial,1,1,0,1,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2021,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2022,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2023,no_curated_rows,0,0,0,0,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2024,partial,5,5,0,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2025,partial,5,4,1,2,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+nhl,NHL,primary,2026,partial,6,1,5,5,0,"nhl_2024,nhl_26_summary,nhl_cba13,nhl_history,nhl_mou25,nhl_playoff_cap25,nhl_recent,nhlpa_history"
+pwhl,PWHL,primary,1990,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1991,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1992,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1993,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1994,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1995,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1996,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1997,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1998,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,1999,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2000,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2001,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2002,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2003,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2004,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2005,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2006,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2007,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2008,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2009,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2010,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2011,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2012,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2013,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2014,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2015,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2016,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2017,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2018,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2019,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2020,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2021,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2022,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2023,out_of_scope_in_year,0,0,0,0,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2024,partial,14,11,3,1,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2025,partial,2,2,0,1,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+pwhl,PWHL,primary,2026,partial,7,4,3,4,0,"pwhl_2425,pwhl_2526,pwhl_2627,pwhl_cba,pwhl_draft23,pwhl_draft24,pwhl_roster26,pwhl_rules,pwhl_start"
+phf,NWHL (2015) / PHF,primary,1990,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1991,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1992,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1993,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1994,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1995,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1996,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1997,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1998,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,1999,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2000,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2001,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2002,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2003,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2004,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2005,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2006,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2007,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2008,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2009,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2010,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2011,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2012,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2013,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2014,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2015,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2016,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2017,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2018,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2019,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2020,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2021,partial,7,7,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2022,no_curated_rows,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2023,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2024,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2025,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+phf,NWHL (2015) / PHF,primary,2026,out_of_scope_in_year,0,0,0,0,0,"phf_2021,phf_bylaws"
+cwhl,Canadian Women's Hockey League,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2004,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2005,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2006,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2007,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2008,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2009,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2010,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2011,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2012,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2013,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2014,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2015,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2016,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2017,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2018,archive_gap,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2019,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2020,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2021,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2022,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2023,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2024,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2025,out_of_scope_in_year,0,0,0,0,0,
+cwhl,Canadian Women's Hockey League,primary,2026,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1990,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1991,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1992,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1993,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1994,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1995,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1996,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1997,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1998,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,1999,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2000,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2001,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2002,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2003,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2004,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2005,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2006,archive_gap,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2007,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2008,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2009,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2010,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2011,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2012,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2013,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2014,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2015,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2016,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2017,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2018,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2019,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2020,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2021,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2022,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2023,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2024,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2025,out_of_scope_in_year,0,0,0,0,0,
+nwhl-original,NWHL (1999),primary,2026,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2004,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2005,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2006,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2007,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2008,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2009,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2010,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2011,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2012,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2013,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2014,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2015,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2016,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2017,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2018,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2019,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2020,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2021,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2022,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2023,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2024,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2025,archive_gap,0,0,0,0,0,
+wwhl,Western Women's Hockey League,primary,2026,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1990,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1991,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1992,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1993,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1994,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1995,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1996,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1997,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1998,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,1999,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2000,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2001,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2002,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2003,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2004,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2005,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2006,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2007,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2008,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2009,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2010,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2011,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2012,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2013,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2014,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2015,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2016,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2017,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2018,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2019,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2020,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2021,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2022,archive_gap,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2023,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2024,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2025,out_of_scope_in_year,0,0,0,0,0,
+pwhpa,PWHPA / Dream Gap Tour,primary,2026,out_of_scope_in_year,0,0,0,0,0,

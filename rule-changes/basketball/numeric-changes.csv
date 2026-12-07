@@ -1,0 +1,88 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+ncaa-mbb-a4acd29c321320,ncaa-mbb,1993,1993-94,clocks,full shot clock,45,35,-10,seconds
+ncaa-mbb-d4c326af81c740,ncaa-mbb,1993,1993-94,clocks,late-period clock-stop window,,60,,seconds
+nba-20a34ebb31bc4e,nba,1994,1994-95,court_dimensions,three-point distance above the break,285,264,-21,inches
+nba-20a34ebb31bc4e,nba,1994,1994-95,court_dimensions,corner distance,264,264,0,inches
+nba-45dbc30033a936,nba,1997,1997-98,court_dimensions,three-point distance above the break,264,285,21,inches
+nba-45dbc30033a936,nba,1997,1997-98,court_dimensions,corner distance,264,264,0,inches
+ncaa-mbb-daf7bc1c0800b3,ncaa-mbb,1999,1999-00,timeouts,short timeout length,20,30,10,seconds
+ncaa-wbb-61075851f80a2c,ncaa-wbb,1999,1999-00,timeouts,short timeout length,20,30,10,seconds
+ncaa-mbb-185622ed23b1b3,ncaa-mbb,2000,2000-01,free_throws,maximum occupied lane spaces,8,6,-2,spaces
+nba-8ec8d9fa4ca7ea,nba,2001,2001-02,clocks,backcourt count,10,8,-2,seconds
+ncaa-mbb-8e8332c0ce3ea1,ncaa-mbb,2005,2005-06,substitutions,disqualified player replacement time,30,20,-10,seconds
+nba-af330aa3384b61,nba,2006,2006,draft,minimum age in draft calendar year,,19,,years
+nba-af330aa3384b61,nba,2006,2006,draft,minimum separation for non-international players,0,1,1,NBA seasons
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,regulation periods,2,4,2,periods
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,length of each regulation period,20,10,-10,minutes
+wnba-ff3417312ba1ec,wnba,2006,2006,clocks,regulation game length,40,40,0,minutes
+wnba-25be193227dd98,wnba,2006,2006,clocks,full shot clock,30,24,-6,seconds
+wnba-86fbfc043cbd01,wnba,2007,2007,clocks,backcourt count,10,8,-2,seconds
+ncaa-mbb-11a314adb318c1,ncaa-mbb,2008,2008-09,court_dimensions,three-point distance,237,249,12,inches
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,prior guarantee and revised target,57,50,-7,percent
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,revised lower bound,,49,,percent
+nba-977755a2a442d6,nba,2011,2011-12,revenue_sharing,revised upper bound,,51,,percent
+ncaa-mbb-b441a1d673ab14,ncaa-mbb,2015,2015-16,clocks,full shot clock,35,30,-5,seconds
+ncaa-mbb-2a5e8eab59303f,ncaa-mbb,2015,2015-16,court_dimensions,restricted-area radius,3,4,1,feet
+ncaa-mbb-12a52910a71768,ncaa-mbb,2015,2015-16,substitutions,disqualified player replacement time,20,15,-5,seconds
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,regulation periods,2,4,2,periods
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,length of each regulation period,20,10,-10,minutes
+ncaa-wbb-8ef043c23ae7b7,ncaa-wbb,2015,2015-16,clocks,regulation game length,40,40,0,minutes
+ncaa-wbb-2f7b8572e888f1,ncaa-wbb,2015,2015-16,free_throws,team fouls for two-shot bonus,10,5,-5,fouls
+ncaa-mbb-07d619c54a8fb5,ncaa-mbb,2017,2017-18,coaching,coaching-box length,28,38,10,feet
+nba-a646592ebb849e,nba,2017,2017-18,roster,two-way slots per team,0,2,2,players
+nba-b9c79685142913,nba,2018,2018-19,clocks,offensive rebound reset,24,14,-10,seconds
+wnba-2917dbb67bd528,wnba,2018,2018,trades,minimum first-round picks retained across two draft years,1,0,-1,picks
+wnba-4ff3abded08962,wnba,2018,2018,coaching,cutoff interval,,2,,weeks
+wnba-50c8c698ba44cd,wnba,2020,2020,revenue_sharing,player share if conditions met,,50,,percent
+wnba-0a912ba8d743a0,wnba,2020,2020,compensation,annual child-care stipend,,5000,,USD
+wnba-aca828d2620759,wnba,2020,2020,compensation,top max base salary,,215000,,USD
+nba-9788aa64909760,nba,2022,2022-23,penalties,added free throws,,1,,free throw
+nba-9788aa64909760,nba,2022,2022-23,penalties,late-game exception window,,120,,seconds
+ncaa-mbb-90ff46470c2ce7,ncaa-mbb,2023,2023-24,coaching,total countable coaches,4,6,2,coaches
+ncaa-mbb-90ff46470c2ce7,ncaa-mbb,2023,2023-24,coaching,new on-campus-only positions,,2,,coaches
+ncaa-wbb-7590a564bc7b3c,ncaa-wbb,2023,2023-24,coaching,total countable coaches,4,6,2,coaches
+ncaa-wbb-7590a564bc7b3c,ncaa-wbb,2023,2023-24,coaching,new on-campus-only positions,,2,,coaches
+nba-3bf7f29ca74182,nba,2023,2023-24,officiating,free throws for flop,,1,,free throw
+nba-b058ed69db530f,nba,2023,2023-24,replay,maximum challenges per team,1,2,1,challenges
+nba-d4510fd399e4e9,nba,2023,2023-24,roster,two-way slots per team,2,3,1,players
+nba-9f7cefefa3c5fa,nba,2023,2023-24,salary_cap,2023–24 second-apron amount above tax threshold,,17500000,,USD
+nba-488bf116bafd7e,nba,2023,2023-24,awards,general award eligibility threshold,,65,,games
+nba-488bf116bafd7e,nba,2023,2023-24,awards,qualifying minutes in ordinary case,,20,,minutes
+nba-488bf116bafd7e,nba,2023,2023-24,awards,qualified short games allowed,,2,,games
+nba-488bf116bafd7e,nba,2023,2023-24,awards,minimum minutes in short game,,15,,minutes
+wnba-9cb2570807613c,wnba,2023,2023,replay,maximum coach challenges,0,1,1,challenges
+wnba-9e9d4b73df60cb,wnba,2023,2023,replay,previous referee-initiated late-game window,120,0,-120,seconds
+wnba-b1ab0b0deb4d81,wnba,2023,2023,penalties,added free throws,,1,,free throw
+wnba-b1ab0b0deb4d81,wnba,2023,2023,penalties,late-game exception window,,120,,seconds
+ncaa-mbb-6226bdc7beb31e,ncaa-mbb,2024,2024,recruiting,previous standard visit ceiling,28,,,visits per rolling two years
+ncaa-mbb-6226bdc7beb31e,ncaa-mbb,2024,2024,recruiting,prior blanket waiver limit,35,,,visits per rolling two years
+ncaa-mbb-2e06c2e7799b05,ncaa-mbb,2024,2024,competition_administration,maximum tours for an athlete at the same school,1,,,tours
+ncaa-mbb-2e06c2e7799b05,ncaa-mbb,2024,2024,competition_administration,school tour interval,4,4,0,years
+ncaa-mbb-4841121f089ee0,ncaa-mbb,2024,2024,transfers,notification window,45,30,-15,days
+ncaa-wbb-6651cf643feb44,ncaa-wbb,2024,2024,recruiting,previous standard visit ceiling,24,,,visits per rolling two years
+ncaa-wbb-6651cf643feb44,ncaa-wbb,2024,2024,recruiting,prior blanket waiver limit,30,,,visits per rolling two years
+ncaa-wbb-0912eacf063226,ncaa-wbb,2024,2024,competition_administration,maximum tours for an athlete at the same school,1,,,tours
+ncaa-wbb-0912eacf063226,ncaa-wbb,2024,2024,competition_administration,school tour interval,4,4,0,years
+ncaa-wbb-5cd51669172258,ncaa-wbb,2024,2024,competition_administration,maximum games against another Division I program,,1,,game
+ncaa-wbb-c4660657038302,ncaa-wbb,2024,2024,transfers,notification window,45,30,-15,days
+wnba-ef54474546ed78,wnba,2024,2024,replay,maximum challenges per team,1,2,1,challenges
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,ordinary full team regulation timeouts,4,5,1,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,20-second regulation timeouts,2,0,-2,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,regulation reset timeouts,0,1,1,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,ordinary overtime timeouts,,2,,timeouts
+wnba-877af18ca1e47f,wnba,2024,2024,timeouts,overtime reset timeouts,,1,,timeouts
+ncaa-mbb-0cc1f412da5441,ncaa-mbb,2025,2025-26,roster,previous scholarship ceiling,13,,,scholarships
+ncaa-mbb-0cc1f412da5441,ncaa-mbb,2025,2025-26,roster,new roster limit,,15,,players
+ncaa-wbb-5ecfdc54bcd49a,ncaa-wbb,2025,2025-26,roster,previous scholarship ceiling,15,,,scholarships
+ncaa-wbb-5ecfdc54bcd49a,ncaa-wbb,2025,2025-26,roster,new roster limit,,15,,players
+wnba-1582a02bb87d26,wnba,2025,2025,playoff_format,maximum finals games,5,7,2,games
+wnba-1582a02bb87d26,wnba,2025,2025,playoff_format,wins needed,3,4,1,wins
+wnba-efef78509f4196,wnba,2025,2025,playoff_format,games hosted by lower seed in a two-game sweep,0,1,1,games
+wnba-866d49cdecba30,wnba,2026,2026,salary_cap,team salary cap (prior rounded),1500000,7000000,5500000,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,maximum individual salary,,1400000,,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,lower service-tier minimum,,270000,,USD
+wnba-cf9133f94fddeb,wnba,2026,2026,compensation,upper service-tier minimum,,300000,,USD
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,standard roster minimum,11,12,1,players
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,developmental slots,0,2,2,players
+wnba-c71ec4071b89c6,wnba,2026,2026,roster,time to restore minimum,,72,,hours
+wnba-e795d1f4e1d107,wnba,2026,2026,free_agency,service threshold for ordinary RFA offer,,4,,years

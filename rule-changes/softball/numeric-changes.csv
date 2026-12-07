@@ -1,0 +1,4 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+ncaa-softball-40a1bce1bb4fa8,ncaa-softball,2024,2024,coaching,countable coaches,3,4,1,coaches
+ncaa-softball-ade8d579708d5b,ncaa-softball,2026,2026,roster,previous scholarship ceiling,12,,,scholarship equivalents
+ncaa-softball-ade8d579708d5b,ncaa-softball,2026,2026,roster,new roster limit,,25,,players

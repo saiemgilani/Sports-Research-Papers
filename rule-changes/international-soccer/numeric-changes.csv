@@ -1,0 +1,10 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+ifab-soccer-0616d57d985bb6,ifab-soccer,2025,2025-26,clocks,keeper possession time,6,8,2,seconds
+ifab-soccer-0616d57d985bb6,ifab-soccer,2025,2025-26,clocks,visible referee countdown,,5,,seconds
+ifab-soccer-b3d52dcdd78fe5,ifab-soccer,2026,2026-27,substitutions,exit time limit,,10,,seconds
+ifab-soccer-b3d52dcdd78fe5,ifab-soccer,2026,2026-27,substitutions,minimum delayed entry wait,,60,,seconds
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,final tournament teams,32,48,16,teams
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,groups,8,12,4,groups
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,first knockout round teams,16,32,16,teams
+fifa-mens-02ef55fb7753f5,fifa-mens,2026,2026,competition_format,third-place teams advancing,0,8,8,teams
+fifa-mens-c821b5aece5438,fifa-mens,2026,2026,revenue_sharing,Club Benefits Programme fund,209000000,355000000,146000000,USD

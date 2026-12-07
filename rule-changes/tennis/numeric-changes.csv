@@ -1,0 +1,5 @@
+change_id,competition_id,year,season,rule_topic,metric,before,after,delta,unit
+atp-tennis-718cab65d5f040,atp-tennis,2023,2023,revenue_sharing,player share of qualifying profits,,50,,percent
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,top-100 guarantee,,300000,,USD
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,rank 101–175 guarantee,,150000,,USD
+atp-tennis-1f4e64f925650a,atp-tennis,2024,2024,compensation,rank 176–250 guarantee,,75000,,USD
