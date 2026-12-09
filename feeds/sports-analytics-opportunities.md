@@ -1,6 +1,6 @@
 # Sports Analytics Opportunities
 
-Generated: 2026-12-08T11:41:13.134676Z
+Generated: 2026-12-09T11:41:12.056802Z
 
 Deadlines are normalized to the timezone shown. Always confirm details on the official page before submitting.
 
