@@ -1,6 +1,6 @@
 # Sports Analytics Opportunities
 
-Generated: 2026-12-17T11:41:25.104704Z
+Generated: 2026-12-20T11:41:41.195609Z
 
 Deadlines are normalized to the timezone shown. Always confirm details on the official page before submitting.
 
@@ -36,13 +36,13 @@ Deadlines are normalized to the timezone shown. Always confirm details on the of
 | cmsac | ok | false | - |
 | csas | ok | false | - |
 | hudl-performance-insights | markers_missing | false | Friday 3rd July 2026 |
-| jsdss | ok | true | - |
+| jsdss | ok | false | - |
 | kaggle-sports | auth_required | false | - |
 | mathsport-asia | markers_missing | false | August 03, 2026 |
-| mathsport-international | ok | false | - |
+| mathsport-international | blocked | false | - |
 | mit-ssac-competitions | ok | false | - |
 | mit-ssac-research-paper-competition | ok | false | - |
-| mlsa | ok | false | - |
-| nessis | ok | false | - |
-| nfl-big-data-bowl | ok | true | - |
+| mlsa | error | false | - |
+| nessis | blocked | false | - |
+| nfl-big-data-bowl | ok | false | - |
 | wsaj | ok | false | - |
